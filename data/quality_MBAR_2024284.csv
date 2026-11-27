@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+MBAR,2024,284,0.19519886869281616,46.615290993582654,191,1.0,31

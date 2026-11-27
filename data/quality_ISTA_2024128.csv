@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+ISTA,2024,128,0.3515410877852145,44.37086608743622,152,0.9802083333333333,31

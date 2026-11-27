@@ -1,0 +1,18 @@
+# Template: runs daily once the repository is public/enabled. Not active while the repo is private/local.
+name: status
+on:
+  schedule: [{cron: "30 9 * * *"}]
+  workflow_dispatch:
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
+      - run: PYTHONPATH=src python -m gnssobs.status --out docs
+      - run: |
+          git config user.name github-actions; git config user.email actions@github.com
+          git add docs/status.json docs/status.html; git commit -m "status update" || true; git push

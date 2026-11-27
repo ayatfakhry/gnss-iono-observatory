@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+ADIS,2024,129,0.10216745441291562,50.56710073710074,155,1.0,31

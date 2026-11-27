@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+TUC2,2024,225,0.2088615637335825,49.01796364379086,75,1.0,31

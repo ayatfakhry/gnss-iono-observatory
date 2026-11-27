@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+YEBE,2024,222,0.11526778401391038,51.58996902148292,117,1.0,31

@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+HRAO,2024,276,0.26856654480529984,47.06426270000609,7,1.0,32

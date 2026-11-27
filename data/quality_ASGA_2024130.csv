@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+ASGA,2024,130,0.14322317551619107,47.636994219653175,12,1.0,31

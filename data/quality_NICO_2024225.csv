@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+NICO,2024,225,0.08671800790398931,50.39493785690292,72,1.0,31

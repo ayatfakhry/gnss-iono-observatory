@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+MALL,2024,131,0.10762832166432972,51.401902137384056,145,1.0,31

@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+NKLG,2024,131,0.24071095414480792,47.11671921043356,198,1.0,32

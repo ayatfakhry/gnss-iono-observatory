@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+RABT,2024,281,0.1550555582508288,48.33283152245058,88,1.0,32

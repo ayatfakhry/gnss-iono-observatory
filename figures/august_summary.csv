@@ -1,0 +1,7 @@
+station,quiet_peak,storm_peak,storm_peak_hour,quiet_peak_17_23,storm_peak_17_23
+YEBE,0.03,0.05,6,0.03,0.04
+RABT,0.21,0.05,21,0.21,0.05
+TUC2,0.12,0.04,16,0.06,0.04
+NICO,0.15,0.14,18,0.14,0.14
+MBAR,1.37,0.15,0,1.37,0.04
+HRAO,0.03,0.04,8,0.02,0.02

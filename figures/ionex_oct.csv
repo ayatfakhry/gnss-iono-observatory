@@ -1,0 +1,5 @@
+station,lat,vtec_quiet_17_23,vtec_storm_17_23,roti_peak_quiet,roti_peak_storm,vtec_change_pct
+YEBE,40.5,39.89,38.05,0.18,0.2,-5.0
+RABT,34.0,61.59,80.3,0.61,0.74,30.0
+MBAR,-0.6,50.17,47.07,1.68,1.05,-6.0
+HRAO,-25.9,35.1,30.28,0.03,0.8,-14.0

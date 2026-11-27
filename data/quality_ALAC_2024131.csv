@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+ALAC,2024,131,0.10485577220901765,50.92936709707634,145,1.0,31

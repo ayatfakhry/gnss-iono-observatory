@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+DJIG,2024,128,0.146149083881298,46.7793604165285,64,1.0,32

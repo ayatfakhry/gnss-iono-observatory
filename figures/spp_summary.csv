@@ -1,0 +1,7 @@
+station,day,if_3d_rms_17_23UTC_m,sf_up_bias_17_23UTC_m,peak_roti
+YEBE,8 May (quiet),3.29,6.87,0.05
+YEBE,10 May (storm),3.29,6.55,0.29
+RABT,8 May (quiet),3.17,14.3,0.04
+RABT,10 May (storm),3.08,10.49,1.82
+MBAR,8 May (quiet),2.58,8.53,2.71
+MBAR,10 May (storm),2.74,3.17,1.47

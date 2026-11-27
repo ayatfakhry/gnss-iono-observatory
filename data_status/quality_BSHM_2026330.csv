@@ -1,0 +1,2 @@
+station,year,doy,mp1_rms_m,snr_l1_mean_dbhz,slips_day,completeness,n_sats
+BSHM,2026,330,0.13406735458861818,47.41695835482207,31,1.0,32

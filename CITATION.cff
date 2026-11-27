@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "GNSS Ionosphere & Positioning Quality Observatory"
+message: "If you use this software, please cite it."
+authors:
+  - family-names: Fakhry
+    given-names: Ayat
+version: 1.4.1
+type: software
+abstract: "Open pipeline for ionospheric irregularity (ROTI) and tracking-quality analysis from IGS/EUREF RINEX data, with four storm case studies (May, August, October 2024 and March 2015)."
