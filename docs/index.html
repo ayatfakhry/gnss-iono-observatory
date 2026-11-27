@@ -1,48 +1,84 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GNSS Ionosphere &amp; Positioning Quality Observatory</title>
-<meta name="description" content="Open-data case study of four geomagnetic storms using GNSS ROTI, CODE TEC maps and single-point positioning.">
-<link rel="stylesheet" href="style.css">
-<style>
-.hero{padding:34px 20px 40px}.hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.15;margin:0 0 12px;max-width:820px}
-.hero p{color:#d3e2f3;max-width:760px;margin:0 0 18px;font-size:17px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:26px}
-.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:14px 16px}
-.stat b{display:block;font-size:30px;line-height:1.1}.stat span{font-size:14px;color:#d3e2f3}
-.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.ev h3{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}.tag{white-space:nowrap}.ev ul{margin:8px 0 0;padding-left:18px;font-size:14px}.ev a.go{display:inline-block;margin-top:10px;font-weight:650;font-size:14px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-img{max-width:100%;height:auto;border-radius:8px}
-footer{padding:30px 0 50px}
-</style></head><body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GNSS Ionosphere Observatory: four geomagnetic storms seen through satellite signals</title>
+<meta name="description" content="An open-data case study of four geomagnetic storms (March 2015, May, August and October 2024) using GNSS signals over Africa and the Mediterranean. Interactive charts and plain-language explanations.">
+<meta property="og:title" content="GNSS Ionosphere Observatory">
+<meta property="og:description" content="Four geomagnetic storms seen through satellite signals. Open data, interactive charts, honest limitations.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12304f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="home">
 <a class="skip" href="#main">Skip to content</a>
-<div class="top"><div class="in"><a class="brand" href="index.html">GNSS Ionosphere Observatory</a><nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Overview</a><a href="dashboard.html">Dashboard</a><a href="report.html">Report</a><a href="https://github.com/ayatfakhry/gnss-iono-observatory">Code</a></nav></div>
-<div class="wrap hero"><h1>What four geomagnetic storms did to GNSS signals over the Mediterranean and Africa</h1>
-<p>An open pipeline turns daily IGS/EUREF RINEX files into ionospheric irregularity indices (ROTI), tracking-quality metrics and positioning checks. Open data only, no logins, no cost.</p>
-<a class="btn" href="dashboard.html">Explore the dashboard</a> <a class="btn ghost" href="report.html">Read the report</a>
-<div class="stats" role="list" aria-label="Headline results">
-<div class="stat" role="listitem"><b>24x</b><span>Rabat evening ROTI against quiet days, 10 May 2024 (1.82 against 0.08). Seen by GPS, Galileo and BeiDou.</span></div>
-<div class="stat" role="listitem"><b>1 of 4</b><span>events shows that strong mid-latitude spike. Aug and Oct 2024 do not reproduce it.</span></div>
-<div class="stat" role="listitem"><b>3 of 4</b><span>events show a clearly weaker post-sunset peak at low-latitude stations (2015, May, Aug 2024).</span></div>
-<div class="stat" role="listitem"><b>0 m</b><span>change in dual-frequency positioning error on the storm evening (3.3 m against 3.3 m at Yebes).</span></div></div></div></div>
+<div class="top"><div class="in">
+  <a class="brand" href="index.html"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="#fff"/><path d="M3 15c5-9 13-9 18 0" fill="none" stroke="#9fc4ee" stroke-width="2" stroke-linecap="round"/><path d="M6 19c4-6 8-6 12 0" fill="none" stroke="#5f9fe0" stroke-width="2" stroke-linecap="round"/></svg><span>GNSS Ionosphere Observatory</span></a>
+  <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Overview</a><a href="dashboard.html">Dashboard</a><a href="learn.html">Plain-language guide</a><a href="methods.html">Methods &amp; limits</a><a href="report.html">Report</a><a href="classic/index.html">Classic site</a><a href="https://github.com/ayatfakhry/gnss-iono-observatory">Code</a></nav>
+</div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Four geomagnetic storms, seen through satellite signals</h1>
+      <p class="lede">GPS-type satellites send radio signals through the ionosphere, a layer of charged gas high above us. When a solar storm hits, that layer can get &ldquo;bumpy&rdquo;. We measured the bumpiness over Africa and the Mediterranean during four large storms, using only free public data. One storm produced a sharp spike over Morocco. The other three did not.</p>
+      <div class="btns"><a class="btn" href="dashboard.html">Explore the dashboard</a><a class="btn ghost" href="learn.html">New to this? Start here</a></div>
+    </div>
+    <section class="card herochart" aria-labelledby="hero-h">
+      <h2 id="hero-h" style="font-size:19px;margin:0 0 2px">Rabat, Morocco: the evening of 10 May 2024</h2>
+      <p class="what" style="margin-bottom:6px">Higher means a bumpier ionosphere. Orange line: the storm day. Grey band: the range over three quiet days before. Hover or tap the chart to read values.</p>
+      <div class="tools"><span class="lab">Scale</span><span class="seg" id="hero-scale" role="group" aria-label="Chart scale"><button type="button" aria-pressed="true" data-v="lin">Linear</button><button type="button" aria-pressed="false" data-v="log">Log</button></span></div>
+      <div class="lg" id="lg-hero"></div>
+      <div class="cw" id="herochart" data-fail></div>
+      <p class="small" style="margin:6px 0 0">Orange shading marks hours when the Kp storm index was 5 or higher. This is one station on one day. See the dashboard for all 13 stations and the three storms that looked different.</p>
+    </section>
+  </div>
+</header>
+
 <main id="main" class="wrap">
-<h2>The four events</h2>
-<div class="events">
-<article class="card ev"><h3>10 May 2024 <span class="tag t-up">Spike</span></h3><div class="small">Kp up to 8.7 · 13 stations</div><ul><li>Rabat 1.8 and Yebes 0.29 against about 0.05 to 0.08.</li><li>Nothing near Egypt: Crete, Cyprus, Israel flat.</li><li>Equatorial post-sunset peak 40 to 60 percent lower.</li></ul><a class="go" href="dashboard.html#event=may2024&station=RABT">Open Rabat in the dashboard &rarr;</a></article>
-<article class="card ev"><h3>12 Aug 2024 <span class="tag t-down">Suppression</span></h3><div class="small">Kp 8 · 6 stations</div><ul><li>No enhancement at Yebes, Rabat, Crete or Cyprus.</li><li>Mbarara post-sunset peak almost absent: 0.04 against 1.4.</li></ul><a class="go" href="dashboard.html#event=aug2024&station=MBAR">Open Mbarara &rarr;</a></article>
-<article class="card ev"><h3>17 Mar 2015 <span class="tag t-down">Suppression</span></h3><div class="small">Kp 7.7 · 6 stations · GPS only</div><ul><li>Post-sunset peak absent at Libreville, Malindi, Maspalomas.</li><li>Weak afternoon bump over Spain and Germany (0.11, 0.15).</li></ul><a class="go" href="dashboard.html#event=mar2015&station=NKLG">Open Libreville &rarr;</a></article>
-<article class="card ev"><h3>10 Oct 2024 <span class="tag t-flat">Not reproduced</span></h3><div class="small">Kp up to 8.7 · 4 stations</div><ul><li>Quiet days already show evening peaks near 0.7 at Rabat.</li><li>Hartebeesthoek rises (0.80 against 0.06).</li></ul><a class="go" href="dashboard.html#event=oct2024&station=RABT">Open Rabat &rarr;</a></article>
-</div>
-<p class="small">Hourly GPS ROTI in TECU/min, elevation above 30 degrees. Quiet baselines are chosen with Kp: 6 May and 7 to 8 Oct 2024 were rejected as disturbed.</p>
-<h2>Two checks that did not give a simple answer</h2>
-<div class="two"><div class="card"><h3>Positioning</h3>Dual-frequency ionosphere-free single-point positioning shows no measurable degradation on the storm evening, even where ROTI reached 1.8. Single-frequency error follows the TEC level, not the irregularities.</div>
-<div class="card"><h3>Global TEC maps</h3>CODE maps match the May pattern (higher evening TEC at Rabat and Yebes, lower at equatorial stations) but not 12 August. TEC level alone does not predict ROTI.</div></div>
-<h2>Example: May 2024, 13 stations</h2>
-<div class="card"><img src="storm_vs_quiet.png" alt="Hourly ROTI at 13 stations on 10 May 2024 (red) against the range of three quiet days (grey). Rabat shows a strong evening spike; low-latitude stations show weaker post-sunset peaks." width="1100"></div>
-<h2>Limitations</h2>
-<div class="note"><ul><li>Four events, one storm day each, 1 to 3 quiet days per baseline.</li><li>No Egyptian station data: none is openly available (NRIAG lists 14 stations but no download). The closest are Crete, Cyprus, Israel and Turkey.</li><li>ROTI is a proxy for irregularities, not a scintillation measurement. Findings are consistent with, not proof of, a mechanism.</li><li>CODE maps are smooth (1 hour, 2.5 by 5 degrees) and cannot resolve irregularities.</li><li>SPP is GPS-only at three stations, broadcast orbits, header coordinates. No PPP.</li><li>RINEX 4 files and BeiDou GEO satellites are not used. 2015 uses a RINEX 2 path, GPS only.</li></ul></div>
-<h2>Data and method</h2>
-<p>Observations and broadcast ephemerides come from the BKG open mirror of IGS and EUREF. Kp is from GFZ Potsdam. Ionosphere maps are CODE final products from the same mirror. ROTI is the standard deviation of the rate of change of slant TEC over 5 minutes, from the geometry-free phase with cycle-slip masking. Everything is reproducible from the repository.</p>
+  <h2>Four storms, four different stories</h2>
+  <p class="mute measure">Each card shows one station: the line is the storm day, the grey band is the quiet-day range. Open one to explore every station.</p>
+  <div class="grid4" style="margin-top:12px">
+    <a class="card ev" href="dashboard.html#event=mar2015&amp;station=NKLG"><h3>St Patrick's Day storm <span class="tag t-down">weaker evening peak</span></h3><div class="date">17 Mar 2015 &bull; Kp 7.7</div><div class="spark" data-spark="mar2015" data-stn="NKLG" role="img" aria-label="Libreville, March 2015"></div><p>The usual post-sunset burst was missing at Libreville, Malindi and Maspalomas.</p><span class="go">Open Libreville</span></a>
+    <a class="card ev" href="dashboard.html#event=may2024&amp;station=RABT"><h3>May 2024 storm <span class="tag t-up">spike</span></h3><div class="date">10 May 2024 &bull; Kp 8.7</div><div class="spark" data-spark="may2024" data-stn="RABT" role="img" aria-label="Rabat, May 2024"></div><p>Rabat reached 1.8 against about 0.07 on quiet days. Nothing near Egypt.</p><span class="go">Open Rabat</span></a>
+    <a class="card ev" href="dashboard.html#event=aug2024&amp;station=MBAR"><h3>August 2024 storm <span class="tag t-down">weaker evening peak</span></h3><div class="date">12 Aug 2024 &bull; Kp 8.0</div><div class="spark" data-spark="aug2024" data-stn="MBAR" role="img" aria-label="Mbarara, August 2024"></div><p>No spike over the Mediterranean. Mbarara's evening peak almost vanished.</p><span class="go">Open Mbarara</span></a>
+    <a class="card ev" href="dashboard.html#event=oct2024&amp;station=RABT"><h3>October 2024 storm <span class="tag t-flat">May result not reproduced</span></h3><div class="date">10 Oct 2024 &bull; Kp 8.7</div><div class="spark" data-spark="oct2024" data-stn="RABT" role="img" aria-label="Rabat, October 2024"></div><p>Quiet days at Rabat already had evening peaks as large as the storm day.</p><span class="go">Open Rabat</span></a>
+  </div>
+
+  <h2>What this tells us, in plain words</h2>
+  <div class="grid2x" style="margin-top:10px">
+    <div class="card"><h3>A big storm does not always do the same thing</h3><p style="margin-top:6px">Three storms of similar strength gave three different pictures. The May spike over Morocco did not repeat in August or October, so it should not be treated as the typical effect of a storm.</p></div>
+    <div class="card"><h3>Near the equator, the evening peak often got weaker</h3><p style="margin-top:6px">In three of the four events the strong post-sunset bumpiness that normally appears at low latitudes was clearly reduced. We report this as an observation. We do not claim to know why.</p></div>
+    <div class="card"><h3>Positioning did not get worse</h3><p style="margin-top:6px">Position fixes made with two signal frequencies showed no measurable extra error on the storm evening at three stations, even at Rabat where the bumpiness was highest. Phones and other receivers were not tested.</p></div>
+    <div class="card"><h3>Smooth global maps miss the story</h3><p style="margin-top:6px">Hourly CODE electron-content maps matched the May pattern but not August. How much ionosphere there is does not, by itself, tell you how bumpy it is.</p></div>
+  </div>
+
+  <h2>How sure are we?</h2>
+  <div class="note" style="margin-top:10px">
+    <h3>Read this before citing any result</h3>
+    <ul>
+      <li><b>Four events only</b>, one storm day each, and 1 to 3 quiet days as the comparison. That is a case study, not a statistical result.</li>
+      <li><b>ROTI is a proxy.</b> It measures how fast the electron content changes, which is related to irregularities. It is not a direct scintillation measurement.</li>
+      <li><b>&ldquo;Consistent with&rdquo; is not &ldquo;proof of&rdquo;.</b> The data fit a storm effect in some cases. They cannot show cause.</li>
+      <li><b>No Egyptian stations.</b> None is openly downloadable. The closest are Crete, Cyprus, Israel and Turkey.</li>
+      <li><b>Not peer reviewed.</b> The code and figures are open so anyone can check them.</li>
+    </ul>
+    <p style="margin:8px 0 0"><a href="methods.html">Full list of limitations and null results</a></p>
+  </div>
+
+  <h2>Open and reproducible</h2>
+  <p class="measure">Everything comes from free sources: station data from the IGS and EUREF networks (BKG mirror), the Kp index from GFZ Potsdam, ionosphere maps from CODE. The Python code, tests and the data behind every chart are in the <a href="https://github.com/ayatfakhry/gnss-iono-observatory">GitHub repository</a>. You can also <a href="data/dashboard.json">download the dashboard data</a>.</p>
 </main>
-<footer class="wrap small">Author: Ayat Fakhry. MIT license. <a href="https://github.com/ayatfakhry/gnss-iono-observatory">Source</a></footer>
-</body></html>
+
+<footer><div class="wrap">
+  <p>Author: Ayat Fakhry. Figures are reproduced by the code in the repository. Please check the numbers against the data before reusing them.</p>
+  <p>MIT licence. Please cite the IGS, EUREF, GFZ Potsdam and CODE when reusing results. <a href="https://github.com/ayatfakhry/gnss-iono-observatory">Source code</a> &bull; <a href="methods.html#cite">How to cite</a></p>
+</div></footer>
+<noscript><div class="wrap"><div class="err">The interactive charts need JavaScript. The figures and tables in the <a href="report.html">report</a> work without it.</div></div></noscript>
+<script src="assets/content.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

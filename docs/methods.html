@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methods and limitations | GNSS Ionosphere Observatory</title>
+<meta name="description" content="Data sources, processing steps, quiet-day choices, limitations and null results of the GNSS Ionosphere Observatory case study.">
+<meta name="theme-color" content="#12304f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="methods">
+<a class="skip" href="#main">Skip to content</a>
+<div class="top"><div class="in">
+  <a class="brand" href="index.html"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="#fff"/><path d="M3 15c5-9 13-9 18 0" fill="none" stroke="#9fc4ee" stroke-width="2" stroke-linecap="round"/><path d="M6 19c4-6 8-6 12 0" fill="none" stroke="#5f9fe0" stroke-width="2" stroke-linecap="round"/></svg><span>GNSS Ionosphere Observatory</span></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Overview</a><a href="dashboard.html">Dashboard</a><a href="learn.html">Plain-language guide</a><a href="methods.html" aria-current="page">Methods &amp; limits</a><a href="report.html">Report</a><a href="classic/index.html">Classic site</a><a href="https://github.com/ayatfakhry/gnss-iono-observatory">Code</a></nav>
+</div></div>
+<main id="main" class="wrap prose">
+  <h1 style="margin-top:32px">Methods and limitations</h1>
+  <p class="lede measure">What was measured, how, and what the results cannot tell you. Version 1.4.1, a case study. Not peer reviewed.</p>
+
+  <h2>What the limits are</h2>
+  <div class="note"><ul>
+    <li><b>Four events.</b> One storm day each, with 1 to 3 quiet days as baseline. No statistics or uncertainty ranges are computed.</li>
+    <li><b>ROTI is a proxy</b> for ionospheric irregularities, not a scintillation measurement. Hourly means hide short bursts.</li>
+    <li><b>Consistent with, not proof of.</b> Nothing here establishes cause.</li>
+    <li><b>No Egyptian station data.</b> None is openly available. The nearest are Crete (TUC2), Cyprus (ASGA, NICO), Israel (BSHM) and Turkey (ISTA).</li>
+    <li><b>CODE maps are smooth</b> (1 hour, 2.5&deg; by 5&deg;) and cannot resolve irregularities.</li>
+    <li><b>Positioning is SPP only,</b> GPS only, at three stations (May), with broadcast orbits and header coordinates accurate to about a metre. No PPP.</li>
+    <li><b>Not used:</b> RINEX 4 files and BeiDou GEO satellites. The 2015 event uses a separate RINEX 2 path, GPS only.</li>
+    <li><b>Station coverage differs</b> by event: 13 stations in May, 6 in August and in 2015, 4 in October.</li>
+    <li><b>Not peer reviewed.</b> Check numbers against the data before reuse.</li>
+  </ul></div>
+
+  <h2>Null and non-reproduced results</h2>
+  <ul class="measure">
+    <li>October 2024 does not reproduce the May mid-latitude spike at Rabat and Yebes; the quiet-day evening peaks there are already large.</li>
+    <li>August 2024 (Kp 8) shows no mid-latitude enhancement.</li>
+    <li>Dual-frequency iono-free SPP shows no measurable degradation on the May storm evening.</li>
+    <li>No enhancement near Egypt (Crete, Cyprus, Israel) in May.</li>
+    <li>CODE maps match May but not August. TEC level alone does not predict ROTI: Mbarara's map TEC was higher on the evening ROTI was lowest.</li>
+    <li>The equatorial post-sunset reduction is an observation with no claimed mechanism.</li>
+    <li>March 2015 (Kp 7.7) shows only a weak afternoon enhancement over Spain and Germany. September 2017 is not included because its archive layout differs on the open mirror.</li>
+  </ul>
+
+  <h2>The four events</h2>
+  <div class="tw card"><table>
+    <thead><tr><th>Event</th><th class="l">Storm day</th><th class="l">Quiet baseline</th><th class="l">Rejected as disturbed</th><th>Stations</th><th class="l">Data</th></tr></thead>
+    <tbody>
+      <tr><td>St Patrick's Day 2015</td><td class="l">17 Mar (Kp 7.7)</td><td class="l">13, 14, 15 Mar</td><td class="l">&ndash;</td><td>6</td><td class="l">GPS ROTI</td></tr>
+      <tr><td>May 2024</td><td class="l">10 May (Kp 8.7)</td><td class="l">7, 8, 9 May</td><td class="l">6 May (Kp 5.3)</td><td>13</td><td class="l">GPS, Galileo, BeiDou, TEC, SPP</td></tr>
+      <tr><td>August 2024</td><td class="l">12 Aug (Kp 8.0)</td><td class="l">8, 9, 10 Aug</td><td class="l">&ndash;</td><td>6</td><td class="l">GPS ROTI, TEC</td></tr>
+      <tr><td>October 2024</td><td class="l">10, 11 Oct (Kp 8.7, 8.3)</td><td class="l">2, 3, 5 Oct</td><td class="l">7, 8 Oct (Kp 6 to 7)</td><td>4</td><td class="l">GPS ROTI, TEC</td></tr>
+    </tbody></table></div>
+
+  <h2>Data sources</h2>
+  <ul class="measure">
+    <li><b>Station observations and broadcast navigation files:</b> daily 30-second RINEX files from IGS and EUREF (EPN) stations, via the open BKG mirror (igs.bkg.bund.de). No account needed.</li>
+    <li><b>Kp index:</b> GFZ Potsdam (kp.gfz.de).</li>
+    <li><b>Ionosphere maps:</b> CODE final global ionosphere maps (IONEX), same mirror.</li>
+  </ul>
+
+  <h2>Processing</h2>
+  <ol class="measure">
+    <li>Compute the geometry-free phase (L1 minus L2) for each satellite. This gives relative slant TEC. One second-frequency signal per satellite is used for the whole day. Galileo uses E1/E5a, BeiDou B1I/B2 (Yebes needed B2b, L7D).</li>
+    <li>Mask cycle slips (jump over 1 m in 30 s).</li>
+    <li>Compute satellite elevation from broadcast ephemerides (own implementation) and keep satellites above 30&deg;.</li>
+    <li>ROTI is the standard deviation, over 5 minutes, of the rate of change of TEC, in TECU per minute. Averaged to hourly values.</li>
+    <li>For each station and event: <em>quiet peak</em> is the mean of each quiet day's highest hourly ROTI between 12 and 23 UTC; <em>storm peak</em> is the same for the storm day. The ratio is storm over quiet.</li>
+    <li>Rules of thumb used for the labels: <b>higher</b> if the storm peak is above 0.1, at least 3&times; the quiet average and above every quiet day; <b>lower</b> if the quiet average is above 0.1, the storm peak is at most half of it and below every quiet day; <b>somewhat higher or lower</b> if it is outside the range of the quiet days but short of those factors; otherwise <b>little change</b>. These are project thresholds, not a standard, and they need the storm value to leave the quiet-day range so that a noisy baseline cannot create a false signal.</li>
+    <li>SPP: GPS broadcast ephemeris, 5-minute epochs, elevation above 10&deg;, simple troposphere term. Dual-frequency ionosphere-free and single-frequency (no ionosphere model) solutions, compared with the header coordinate.</li>
+  </ol>
+
+  <h2>Reproduce it</h2>
+<pre>pip install -r requirements.txt
+PYTHONPATH=src python -m pytest -q
+PYTHONPATH=src python -m gnssobs.pipeline --stations RABT00MAR --doys 131 --out data
+PYTHONPATH=src python -m gnssobs.report
+python scripts/build_dashboard_data.py   # writes docs/data/dashboard.json</pre>
+  <p class="measure">About 20 seconds per station-day for GPS and 60 seconds for three constellations on one CPU. Raw RINEX files and ionosphere maps are not bundled; the scripts download them from the open mirror.</p>
+
+  <h2>The data behind the charts</h2>
+  <p class="measure"><a href="data/dashboard.json">data/dashboard.json</a> holds hourly ROTI, per-constellation ROTI, TEC at the station, SPP error and Kp for every station and day shown. Each station page on the dashboard also offers a CSV download.</p>
+
+  <h2>Original report figures</h2>
+  <p class="small measure">Static versions of the project's figures, with the full <a href="report.html">report</a> alongside.</p>
+  <div class="grid2">
+    <figure class="card"><img loading="lazy" src="storm_vs_quiet.png" alt="Hourly ROTI at 13 stations on 10 May 2024 (red) against the range of three quiet days (grey). Rabat shows a strong evening spike; low-latitude stations show weaker post-sunset peaks." width="1100" height="850"><figcaption>May 2024: 13 stations, storm day against quiet range.</figcaption></figure>
+    <figure class="card"><img loading="lazy" src="multi_constellation.png" alt="ROTI from GPS, Galileo and BeiDou at Yebes, Rabat and Mbarara, storm day above and quiet day below. All three systems agree at Rabat." width="1100"><figcaption>GPS, Galileo and BeiDou agree at Rabat.</figcaption></figure>
+    <figure class="card"><img loading="lazy" src="kp_vs_roti.png" alt="Kp index and hourly ROTI for 7 to 10 May 2024. The Kp rise late on 10 May coincides with the evening ROTI spike at Rabat and Yebes." width="1100"><figcaption>Kp and ROTI, 7 to 10 May 2024.</figcaption></figure>
+    <figure class="card"><img loading="lazy" src="spp_vs_roti.png" alt="Single-point positioning error against ROTI at Yebes, Rabat and Mbarara. Dual-frequency error does not rise on the storm evening." width="1100"><figcaption>Positioning error against ROTI (null result).</figcaption></figure>
+  </div>
+
+  <h2 id="cite">How to cite</h2>
+  <p class="measure">Fakhry, A. (2026). <em>GNSS Ionosphere &amp; Positioning Quality Observatory</em> (version 1.4.1) [Software]. https://github.com/ayatfakhry/gnss-iono-observatory. No DOI has been minted yet; see <code>CITATION.cff</code> and <code>RELEASE.md</code> in the repository. Please also credit IGS, EUREF, GFZ Potsdam and CODE.</p>
+
+</main>
+<footer><div class="wrap"><p>MIT licence. <a href="https://github.com/ayatfakhry/gnss-iono-observatory">Source code</a></p></div></footer>
+</body>
+</html>

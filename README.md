@@ -4,6 +4,13 @@ Open Python pipeline that turns daily IGS/EUREF GNSS observation files into iono
 
 Figures are reproduced by the code. Findings are case-study observations ("consistent with"), not validated results. See `report.pdf`, `docs/index.html` (overview), `docs/dashboard.html` (interactive, static: hover values, drag to zoom, toggle series, log scale, data tables) and `docs/report.html`. The dashboard reads `docs/data/dashboard.json`, built by `python scripts/build_dashboard_data.py`.
 
+Current version: v1.4.1.
+
+## Website (`docs/`, GitHub Pages)
+- `docs/index.html`, `dashboard.html`, `learn.html`, `methods.html`: the main site (plain-language guide, interactive dashboard, methods and limits).
+- `docs/classic/`: the earlier overview and dashboard, still working.
+- `docs/report.html` and `report.pdf`: the full report. `docs/status.html`: live status page example.
+
 ## What it does
 - `gnssobs.fetch`: downloads RINEX 3 obs + broadcast nav (IGS, falls back to EUREF/EPN)
 - `gnssobs.ephemeris`: broadcast ephemeris, satellite position, elevation (GPS, Galileo, BeiDou)

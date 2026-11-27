@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GNSS Ionosphere &amp; Positioning Quality Observatory</title>
+<meta name="description" content="Open-data case study of four geomagnetic storms using GNSS ROTI, CODE TEC maps and single-point positioning.">
+<link rel="stylesheet" href="../style.css">
+<style>
+.hero{padding:34px 20px 40px}.hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.15;margin:0 0 12px;max-width:820px}
+.hero p{color:#d3e2f3;max-width:760px;margin:0 0 18px;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:26px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:30px;line-height:1.1}.stat span{font-size:14px;color:#d3e2f3}
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.ev h3{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}.tag{white-space:nowrap}.ev ul{margin:8px 0 0;padding-left:18px;font-size:14px}.ev a.go{display:inline-block;margin-top:10px;font-weight:650;font-size:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+img{max-width:100%;height:auto;border-radius:8px}
+footer{padding:30px 0 50px}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top"><div class="in"><a class="brand" href="index.html">GNSS Ionosphere Observatory</a><nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Overview</a><a href="dashboard.html">Dashboard</a><a href="../report.html">Report</a><a href="../index.html">New site</a><a href="https://github.com/ayatfakhry/gnss-iono-observatory">Code</a></nav></div>
+<div class="wrap hero"><h1>What four geomagnetic storms did to GNSS signals over the Mediterranean and Africa</h1>
+<p>An open pipeline turns daily IGS/EUREF RINEX files into ionospheric irregularity indices (ROTI), tracking-quality metrics and positioning checks. Open data only, no logins, no cost.</p>
+<a class="btn" href="dashboard.html">Explore the dashboard</a> <a class="btn ghost" href="../report.html">Read the report</a>
+<div class="stats" role="list" aria-label="Headline results">
+<div class="stat" role="listitem"><b>24x</b><span>Rabat evening ROTI against quiet days, 10 May 2024 (1.82 against 0.08). Seen by GPS, Galileo and BeiDou.</span></div>
+<div class="stat" role="listitem"><b>1 of 4</b><span>events shows that strong mid-latitude spike. Aug and Oct 2024 do not reproduce it.</span></div>
+<div class="stat" role="listitem"><b>3 of 4</b><span>events show a clearly weaker post-sunset peak at low-latitude stations (2015, May, Aug 2024).</span></div>
+<div class="stat" role="listitem"><b>0 m</b><span>change in dual-frequency positioning error on the storm evening (3.3 m against 3.3 m at Yebes).</span></div></div></div></div>
+<main id="main" class="wrap">
+<h2>The four events</h2>
+<div class="events">
+<article class="card ev"><h3>10 May 2024 <span class="tag t-up">Spike</span></h3><div class="small">Kp up to 8.7 · 13 stations</div><ul><li>Rabat 1.8 and Yebes 0.29 against about 0.05 to 0.08.</li><li>Nothing near Egypt: Crete, Cyprus, Israel flat.</li><li>Equatorial post-sunset peak 40 to 60 percent lower.</li></ul><a class="go" href="dashboard.html#event=may2024&station=RABT">Open Rabat in the dashboard &rarr;</a></article>
+<article class="card ev"><h3>12 Aug 2024 <span class="tag t-down">Suppression</span></h3><div class="small">Kp 8 · 6 stations</div><ul><li>No enhancement at Yebes, Rabat, Crete or Cyprus.</li><li>Mbarara post-sunset peak almost absent: 0.04 against 1.4.</li></ul><a class="go" href="dashboard.html#event=aug2024&station=MBAR">Open Mbarara &rarr;</a></article>
+<article class="card ev"><h3>17 Mar 2015 <span class="tag t-down">Suppression</span></h3><div class="small">Kp 7.7 · 6 stations · GPS only</div><ul><li>Post-sunset peak absent at Libreville, Malindi, Maspalomas.</li><li>Weak afternoon bump over Spain and Germany (0.11, 0.15).</li></ul><a class="go" href="dashboard.html#event=mar2015&station=NKLG">Open Libreville &rarr;</a></article>
+<article class="card ev"><h3>10 Oct 2024 <span class="tag t-flat">Not reproduced</span></h3><div class="small">Kp up to 8.7 · 4 stations</div><ul><li>Quiet days already show evening peaks near 0.7 at Rabat.</li><li>Hartebeesthoek rises (0.80 against 0.06).</li></ul><a class="go" href="dashboard.html#event=oct2024&station=RABT">Open Rabat &rarr;</a></article>
+</div>
+<p class="small">Hourly GPS ROTI in TECU/min, elevation above 30 degrees. Quiet baselines are chosen with Kp: 6 May and 7 to 8 Oct 2024 were rejected as disturbed.</p>
+<h2>Two checks that did not give a simple answer</h2>
+<div class="two"><div class="card"><h3>Positioning</h3>Dual-frequency ionosphere-free single-point positioning shows no measurable degradation on the storm evening, even where ROTI reached 1.8. Single-frequency error follows the TEC level, not the irregularities.</div>
+<div class="card"><h3>Global TEC maps</h3>CODE maps match the May pattern (higher evening TEC at Rabat and Yebes, lower at equatorial stations) but not 12 August. TEC level alone does not predict ROTI.</div></div>
+<h2>Example: May 2024, 13 stations</h2>
+<div class="card"><img src="../storm_vs_quiet.png" alt="Hourly ROTI at 13 stations on 10 May 2024 (red) against the range of three quiet days (grey). Rabat shows a strong evening spike; low-latitude stations show weaker post-sunset peaks." width="1100"></div>
+<h2>Limitations</h2>
+<div class="note"><ul><li>Four events, one storm day each, 1 to 3 quiet days per baseline.</li><li>No Egyptian station data: none is openly available (NRIAG lists 14 stations but no download). The closest are Crete, Cyprus, Israel and Turkey.</li><li>ROTI is a proxy for irregularities, not a scintillation measurement. Findings are consistent with, not proof of, a mechanism.</li><li>CODE maps are smooth (1 hour, 2.5 by 5 degrees) and cannot resolve irregularities.</li><li>SPP is GPS-only at three stations, broadcast orbits, header coordinates. No PPP.</li><li>RINEX 4 files and BeiDou GEO satellites are not used. 2015 uses a RINEX 2 path, GPS only.</li></ul></div>
+<h2>Data and method</h2>
+<p>Observations and broadcast ephemerides come from the BKG open mirror of IGS and EUREF. Kp is from GFZ Potsdam. Ionosphere maps are CODE final products from the same mirror. ROTI is the standard deviation of the rate of change of slant TEC over 5 minutes, from the geometry-free phase with cycle-slip masking. Everything is reproducible from the repository.</p>
+</main>
+<footer class="wrap small">Author: Ayat Fakhry. MIT license. <a href="https://github.com/ayatfakhry/gnss-iono-observatory">Source</a></footer>
+</body></html>

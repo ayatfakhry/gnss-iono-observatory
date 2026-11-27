@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · GNSS Ionosphere Observatory</title><link rel="stylesheet" href="../style.css">
+<style>
+.ctl{position:sticky;top:0;z-index:5;background:rgba(243,246,250,.96);backdrop-filter:blur(6px);padding:10px 0;border-bottom:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}.f{display:flex;flex-direction:column;font-size:12px;color:var(--mute);gap:3px}
+select{font:inherit;font-size:15px;padding:8px 10px;border:1px solid #c5d0dc;border-radius:8px;background:#fff;color:var(--ink);min-width:150px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}.chip{font:inherit;font-size:13px;border:1px solid #c5d0dc;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.sum{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:14px}.sum .big{font-size:28px;font-weight:750;line-height:1}.sum .k{font-size:13px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}.card{min-width:0}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:center}
+.tools{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--mute)}.tools button,.tools label{font:inherit;font-size:13px}
+.tools button{border:1px solid #c5d0dc;background:#fff;border-radius:6px;padding:3px 9px;cursor:pointer}
+.lg{display:flex;flex-wrap:wrap;gap:6px 10px;margin:6px 0}
+.lg button{font:inherit;font-size:13px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer;display:flex;align-items:center;gap:6px;color:var(--ink)}
+.lg button[aria-pressed=false]{opacity:.45;text-decoration:line-through}.sw{width:18px;height:0;border-top:3px solid}
+.cw{position:relative;touch-action:pan-y}svg{display:block;width:100%;height:auto;overflow:visible}svg text{font-size:12px;fill:#4a596a}
+.tip{position:absolute;pointer-events:none;background:#14233a;color:#fff;font-size:12.5px;padding:7px 10px;border-radius:8px;white-space:nowrap;z-index:4;box-shadow:0 4px 14px rgba(0,0,0,.25);display:none}
+.tip b{display:block;margin-bottom:2px}.tip i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.tw{overflow-x:auto}table{border-collapse:collapse;font-size:14px;width:100%;min-width:520px}td,th{padding:6px 10px;border-bottom:1px solid #edf1f5;text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}
+tbody tr{cursor:pointer}tbody tr:hover{background:#f1f6fc}tr.sel{background:#e3eefb}
+details summary{cursor:pointer;font-size:13px;color:var(--brand2);margin-top:6px}.dt{max-height:260px;overflow:auto;margin-top:6px}
+.dt table{min-width:0;font-size:12px}
+@media(max-width:640px){.f:first-child{flex-basis:100%}.sum .big{font-size:24px}select{min-width:0;width:100%}.f{flex:1 1 140px}h2{font-size:19px}}
+</style></head><body>
+<a class="skip" href="#charts">Skip to charts</a>
+<div class="top"><div class="in"><a class="brand" href="index.html">GNSS Ionosphere Observatory</a><nav class="nav" aria-label="Main"><a href="index.html">Overview</a><a href="dashboard.html" aria-current="page">Dashboard</a><a href="../report.html">Report</a><a href="../index.html">New site</a><a href="https://github.com/ayatfakhry/gnss-iono-observatory">Code</a></nav></div></div>
+<div class="ctl"><div class="wrap">
+<div class="row"><div class="f"><label for="ev">Event</label><select id="ev"></select></div><div class="f"><label for="st">Station</label><select id="st"></select></div>
+<div class="small" id="meta" aria-live="polite" style="flex:1 1 280px"></div></div>
+<div class="chips" role="group" aria-label="Highlights" id="chips"></div></div></div>
+<main class="wrap" id="charts">
+<div class="card sum" id="sum" aria-live="polite"></div>
+<div class="note" id="note" style="margin-top:14px"></div>
+<div class="grid">
+<section class="card" aria-labelledby="h-kp"><h3 id="h-kp">Kp index (GFZ, 3-hourly)</h3><div class="cw" id="kp"></div></section>
+<section class="card" aria-labelledby="h-roti"><div class="ph"><h3 id="h-roti">ROTI, GPS (elevation above 30&deg;, hourly mean)</h3>
+<div class="tools"><label><input type="checkbox" id="log"> log scale</label><button id="reset" type="button" hidden>Reset zoom</button><span class="small">Drag on a chart to zoom</span></div></div>
+<div class="lg" id="lg-roti"></div><div class="cw" id="roti"></div>
+<details><summary>Show values as a table</summary><div class="dt" id="dt-roti"></div></details></section>
+<section class="card" id="pmulti" aria-labelledby="h-multi"><h3 id="h-multi">ROTI by constellation: storm day (solid) against quiet-day mean (dashed)</h3><div class="lg" id="lg-multi"></div><div class="cw" id="multi"></div></section>
+<section class="card" id="ptec" aria-labelledby="h-tec"><h3 id="h-tec">CODE global ionosphere map: VTEC at the station</h3><div class="lg" id="lg-tec"></div><div class="cw" id="tec"></div><p class="small">1-hour maps, 2.5&deg; by 5&deg; grid: background TEC, not irregularities.</p></section>
+<section class="card" id="pspp" aria-labelledby="h-spp"><h3 id="h-spp">Single-point positioning, 3D RMS (dual-frequency, ionosphere-free)</h3><div class="lg" id="lg-spp"></div><div class="cw" id="spp"></div></section>
+<section class="card" aria-labelledby="h-all"><h3 id="h-all">All stations in this event</h3><div class="tw" id="tbl"></div><p class="small">Select a row to open that station. Peak = highest hourly ROTI between 12 and 23 UTC (afternoon to night, when the effects appear); quiet = mean of the quiet-day peaks. Tag: higher or lower than 3x / 0.5x the quiet peak, when the peak is above 0.1.</p></section>
+</div>
+<div class="note" style="margin:16px 0 40px"><b>Read before citing.</b> Four events, one storm day each, 1 to 3 quiet days per baseline. ROTI is a proxy for irregularities, not a scintillation measurement. No Egyptian station data is openly available. Findings are consistent with, not proof of, a mechanism. Some panels do not exist for every event.</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const C={storm:"#d9382f",storm2:"#f08a24",quiet:"#7a8797",G:"#2b6cb0",E:"#2f9e6b",C:"#8e5bd0"};
+const HL=[["may2024","RABT","Rabat spike, May 2024"],["aug2024","MBAR","Mbarara, Aug 2024"],["mar2015","NKLG","Libreville, Mar 2015"],["oct2024","RABT","Rabat, Oct 2024 (not reproduced)"]];
+let D=null,S={zoom:null,hidden:{},log:false};
+const avg=a=>{const v=a.filter(x=>x!=null);return v.length?v.reduce((p,q)=>p+q,0)/v.length:null};
+const col=(arrs,f)=>arrs[0].map((_,i)=>{const v=arrs.map(a=>a[i]).filter(x=>x!=null);return v.length?f(v):null});
+const mean=a=>col(a,v=>v.reduce((p,q)=>p+q,0)/v.length),lo=a=>col(a,v=>Math.min(...v)),hi=a=>col(a,v=>Math.max(...v));
+const pk=a=>{const v=a.slice(12).filter(x=>x!=null);return v.length?Math.max(...v):null};
+const rx=r=>r>=10?r.toFixed(0)+'x':(r>=0.1?r.toFixed(1)+'x':r.toFixed(2)+'x');const fmt=v=>v==null?"-":(Math.abs(v)<10?v.toFixed(2):v.toFixed(1));
+function chart(id,o){ // o:{series:[{k,label,y,c,dash}],band,ylabel,unit,log}
+  const el=$(id),w=Math.max(280,el.clientWidth||600),h=w<520?250:270,m={l:w<520?40:50,r:10,t:10,b:36};
+  const z=S.zoom||[0,23],x0=z[0],x1=z[1],hid=S.hidden[id]||{};
+  const vis=o.series.filter(s=>!hid[s.k]);let ys=[];vis.forEach(s=>{for(let i=Math.ceil(x0);i<=x1;i++)if(s.y[i]!=null)ys.push(s.y[i])});
+  if(o.band&&!hid.band)for(let i=Math.ceil(x0);i<=x1;i++){if(o.band.hi[i]!=null)ys.push(o.band.hi[i])}
+  const log=o.log&&S.log;let ymax=Math.max(...(ys.length?ys:[0.1]),0.05)*1.1,ymin=0;
+  if(log){ymin=0.01;ymax=Math.max(ymax,0.1);}
+  const X=x=>m.l+(x-x0)/(x1-x0)*(w-m.l-m.r),Y=y=>{if(log)y=Math.max(y,ymin);return log?h-m.b-(Math.log10(y/ymin)/Math.log10(ymax/ymin))*(h-m.t-m.b):h-m.b-(y-ymin)/(ymax-ymin)*(h-m.t-m.b)};
+  let ticks=[];if(log){for(let p=ymin;p<=ymax*1.001;p*=10)ticks.push(p)}else{const st=niceStep(ymax/4);for(let v=0;v<=ymax;v+=st)ticks.push(v)}
+  let s=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${o.ylabel} against UTC hour. Use the table or hover for values.">`;
+  ticks.forEach(v=>s+=`<line x1="${m.l}" x2="${w-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e8edf3"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${v>=10?v.toFixed(0):(v>=1?v.toFixed(1):v.toFixed(2).replace(/0+$/,"").replace(/\.$/,""))}</text>`);
+  const xs=x1-x0>12?3:(x1-x0>6?2:1);for(let t=Math.ceil(x0);t<=x1;t+=1)if((t-Math.ceil(x0))%xs==0)s+=`<text x="${X(t)}" y="${h-18}" text-anchor="middle">${String(t).padStart(2,"0")}</text>`;
+  s+=`<text x="${(w+m.l)/2}" y="${h-3}" text-anchor="middle">UTC hour</text><text transform="translate(12 ${(h-m.b)/2}) rotate(-90)" text-anchor="middle">${o.ylabel}</text>`;
+  if(o.band&&!hid.band){let p=[];for(let i=Math.ceil(x0);i<=x1;i++)if(o.band.lo[i]!=null)p.push(X(i)+","+Y(o.band.lo[i]));for(let i=Math.floor(x1);i>=x0;i--)if(o.band.hi[i]!=null)p.push(X(i)+","+Y(o.band.hi[i]));s+=`<polygon points="${p.join(" ")}" fill="#c9d3df" opacity=".6"/>`}
+  vis.forEach(se=>{let d="",pen=false;for(let i=0;i<24;i++){const v=se.y[i];if(v==null){pen=false;continue}d+=(pen?"L":"M")+X(i).toFixed(1)+" "+Y(v).toFixed(1);pen=true}s+=`<path d="${d}" fill="none" stroke="${se.c}" stroke-width="${se.dash?1.8:2.6}" ${se.dash?'stroke-dasharray="6 4"':""} stroke-linejoin="round" clip-path="url(#cp-${id})"/>`});
+  s+=`<defs><clipPath id="cp-${id}"><rect x="${m.l}" y="0" width="${w-m.l-m.r}" height="${h-m.b+2}"/></clipPath></defs><line class="cur" y1="${m.t}" y2="${h-m.b}" stroke="#14233a" stroke-width="1" visibility="hidden"/><rect class="sel" y="${m.t}" height="${h-m.t-m.b}" fill="#2b6cb0" opacity=".15" visibility="hidden"/><rect class="hit" x="${m.l}" y="${m.t}" width="${w-m.l-m.r}" height="${h-m.t-m.b}" fill="transparent" tabindex="0" aria-label="${o.ylabel} chart: hover, or use left and right arrow keys, to read values"/></svg><div class="tip"></div>`;
+  el.innerHTML=s;
+  // legend
+  const lg=$("lg-"+id);if(lg){lg.innerHTML="";const items=(o.band?[{k:"band",label:o.band.label,c:"#c9d3df",band:1}]:[]).concat(o.series);items.forEach(it=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed",hid[it.k]?"false":"true");b.innerHTML=`<span class="sw" style="${it.band?"border-top:8px solid "+it.c:"border-top-color:"+it.c+(it.dash?";border-top-style:dashed":"")}"></span>${it.label}`;b.onclick=()=>{S.hidden[id]=Object.assign({},hid,{[it.k]:!hid[it.k]});chart(id,o)};lg.appendChild(b)})}
+  // interaction
+  const svg=el.querySelector("svg"),tip=el.querySelector(".tip"),cur=svg.querySelector(".cur"),sel=svg.querySelector(".sel"),hit=svg.querySelector(".hit");
+  const hourAt=px=>{const r=svg.getBoundingClientRect(),x=(px-r.left)*(w/r.width);return Math.min(Math.max(Math.round(x0+(x-m.l)/(w-m.l-m.r)*(x1-x0)),Math.ceil(x0)),Math.floor(x1))};
+  const show=i=>{cur.setAttribute("x1",X(i));cur.setAttribute("x2",X(i));cur.setAttribute("visibility","visible");
+    let t=`<b>${String(i).padStart(2,"0")}:00 UTC</b>`;if(o.band&&!hid.band&&o.band.lo[i]!=null)t+=`<span><i style="background:#c9d3df"></i>${o.band.label}: ${fmt(o.band.lo[i])} to ${fmt(o.band.hi[i])}</span><br>`;
+    vis.forEach(se=>{t+=`<span><i style="background:${se.c}"></i>${se.label}: ${fmt(se.y[i])} ${o.unit||""}</span><br>`});tip.innerHTML=t;tip.style.display="block";
+    const px=X(i)/w*el.clientWidth,tw=tip.offsetWidth;tip.style.left=Math.min(Math.max(px+12,4),el.clientWidth-tw-4)+"px";tip.style.top="8px"};
+  const hide=()=>{cur.setAttribute("visibility","hidden");tip.style.display="none"};
+  let down=null;
+  hit.addEventListener("pointermove",e=>{show(hourAt(e.clientX));if(down!=null){const a=Math.min(down,e.clientX),b=Math.max(down,e.clientX),r=svg.getBoundingClientRect(),k=w/r.width;sel.setAttribute("x",(a-r.left)*k);sel.setAttribute("width",(b-a)*k);sel.setAttribute("visibility","visible")}});
+  hit.addEventListener("pointerleave",()=>{hide()});
+  hit.addEventListener("pointerdown",e=>{down=e.clientX;hit.setPointerCapture(e.pointerId)});
+  hit.addEventListener("pointerup",e=>{if(down!=null&&Math.abs(e.clientX-down)>14){const a=hourAt(Math.min(down,e.clientX)),b=hourAt(Math.max(down,e.clientX));if(b-a>=2){S.zoom=[a,b];renderAll()}}down=null;sel.setAttribute("visibility","hidden")});
+  hit.addEventListener("dblclick",()=>{S.zoom=null;renderAll()});
+  let kb=12;hit.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){kb=Math.min(Math.max(kb+(e.key==="ArrowRight"?1:-1),Math.ceil(x0)),Math.floor(x1));show(kb);e.preventDefault()}});
+  hit.addEventListener("blur",hide);
+}
+function niceStep(x){const p=Math.pow(10,Math.floor(Math.log10(x))),f=x/p;return (f<1.5?1:f<3?2:f<7?5:10)*p}
+function kpChart(ev){const el=$("kp"),w=Math.max(280,el.clientWidth||600),h=150,m={l:34,r:8,t:8,b:30};
+  const ds=Object.entries(ev.dates).sort((a,b)=>a[1]<b[1]?-1:1),t0=Date.parse(ds[0][1]+"T00:00:00Z"),t1=Date.parse(ds[ds.length-1][1]+"T24:00:00Z");
+  const X=t=>m.l+(t-t0)/(t1-t0)*(w-m.l-m.r),Y=v=>h-m.b-v/9*(h-m.t-m.b);
+  let s=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Kp index for the event days. Red bars are Kp 5 or higher.">`;
+  [0,3,5,7,9].forEach(v=>s+=`<line x1="${m.l}" x2="${w-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v==5?"#f0b4af":"#e8edf3"}"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`);
+  const bw=(X(t0+3*3600e3)-X(t0));
+  ev.kp.forEach(([t,v])=>{const x=X(Date.parse(t)),storm=ev.storm.some(d=>t.slice(0,10)===ev.dates[d]);s+=`<rect x="${x+.5}" y="${Y(v)}" width="${Math.max(bw-1,1)}" height="${Y(0)-Y(v)}" fill="${v>=5?C.storm:(storm?"#f2a29c":"#a9b6c6")}"><title>${t.slice(0,16).replace("T"," ")} UTC, Kp ${v}</title></rect>`});
+  ds.forEach(([d,dt])=>{const x=X(Date.parse(dt+"T00:00:00Z")),stm=ev.storm.includes(+d);s+=`<line x1="${x}" x2="${x}" y1="${m.t}" y2="${h-m.b}" stroke="#aeb9c6" stroke-dasharray="2 3"/><text x="${x+3}" y="${h-12}" ${stm?'style="font-weight:700;fill:#a3231b"':""}>${dt.slice(5)}${stm?" storm":""}</text>`});
+  el.innerHTML=s+"</svg>"}
+function stationStats(ev,x){const qp=ev.quiet.filter(d=>x.roti[d]).map(d=>pk(x.roti[d])),sd=ev.storm.filter(d=>x.roti[d]);const qm=avg(qp),sp=Math.max(...sd.map(d=>pk(x.roti[d]))),sh=sd.map(d=>12+x.roti[d].slice(12).indexOf(Math.max(...x.roti[d].slice(12).filter(v=>v!=null))));return{qm,sp,sh,r:sp/qm}}
+function tag(st){if(st.sp>0.1&&st.r>=3)return'<span class="tag t-up">higher</span>';if(st.qm>0.1&&st.r<=0.5)return'<span class="tag t-down">lower</span>';return'<span class="tag t-flat">little change</span>'}
+let CUR={};
+function renderAll(){
+  const ev=D.events[$("ev").value],sn=$("st").value,s=ev.stations[sn];CUR={ev,sn,s};
+  $("reset").hidden=!S.zoom;location.hash=`event=${$("ev").value}&station=${sn}`;
+  $("note").textContent=ev.note;
+  $("meta").textContent=(s.lat!=null?`${sn} at about ${s.lat.toFixed(1)}\u00b0, ${s.lon.toFixed(1)}\u00b0. `:"")+`Storm ${ev.storm.map(d=>ev.dates[d]).join(", ")}; quiet ${ev.quiet.map(d=>ev.dates[d]).join(", ")}.`;
+  document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.e===$("ev").value&&c.dataset.s===sn?"true":"false"));
+  const st=stationStats(ev,s);
+  $("sum").innerHTML=`<div><div class="big">${fmt(st.sp)}</div><div class="k">storm-day peak ROTI, 12-23 UTC (hour ${st.sh.map(h=>String(h).padStart(2,"0")).join(", ")} UTC)</div></div><div><div class="big" style="color:var(--mute)">${fmt(st.qm)}</div><div class="k">quiet-day peak, 12-23 UTC (mean)</div></div><div><div class="big">${rx(st.r)}</div><div class="k">${tag(st)} on the storm day</div></div>`;
+  kpChart(ev);
+  const q=ev.quiet.filter(d=>s.roti[d]).map(d=>s.roti[d]),ser=[];
+  if(q.length>1)ser.push({k:"qm",label:"quiet mean",y:mean(q),c:C.quiet,dash:1});else if(q.length==1)ser.push({k:"q1",label:"quiet day",y:q[0],c:C.quiet,dash:1});
+  ev.storm.forEach((d,i)=>{if(s.roti[d])ser.push({k:"s"+d,label:"storm "+ev.dates[d].slice(5),y:s.roti[d],c:i?C.storm2:C.storm})});
+  chart("roti",{series:ser,band:q.length>1?{lo:lo(q),hi:hi(q),label:"quiet range ("+q.length+" days)"}:null,ylabel:"ROTI (TECU/min)",unit:"TECU/min",log:true});
+  let t="<table><thead><tr><th>UTC</th>"+ser.map(x=>`<th>${x.label}</th>`).join("")+"</tr></thead><tbody>";for(let i=0;i<24;i++)t+=`<tr><td>${String(i).padStart(2,"0")}</td>${ser.map(x=>`<td>${fmt(x.y[i])}</td>`).join("")}</tr>`;$("dt-roti").innerHTML=t+"</tbody></table>";
+  const m=s.multi||{};$("pmulti").hidden=!Object.keys(m).length;
+  if(Object.keys(m).length){const sd=ev.storm[0],s2=[],nm={G:"GPS",E:"Galileo",C:"BeiDou"};["G","E","C"].forEach(sy=>{const qq=ev.quiet.filter(d=>m[d]&&m[d][sy]).map(d=>m[d][sy]);if(qq.length)s2.push({k:"q"+sy,label:nm[sy]+" quiet",y:mean(qq),c:C[sy],dash:1});if(m[sd]&&m[sd][sy])s2.push({k:"s"+sy,label:nm[sy]+" storm",y:m[sd][sy],c:C[sy]})});chart("multi",{series:s2,ylabel:"ROTI (TECU/min)",unit:"TECU/min",log:true})}
+  const tk=Object.keys(s.tec||{});$("ptec").hidden=!tk.length;
+  if(tk.length){const qq=ev.quiet.filter(d=>s.tec[d]).map(d=>s.tec[d]),s3=[];if(qq.length)s3.push({k:"qm",label:"quiet mean",y:mean(qq),c:C.quiet,dash:1});ev.storm.forEach((d,i)=>{if(s.tec[d])s3.push({k:"s"+d,label:"storm "+ev.dates[d].slice(5),y:s.tec[d],c:i?C.storm2:C.storm})});chart("tec",{series:s3,ylabel:"VTEC (TECU)",unit:"TECU"})}
+  const sk=Object.keys(s.spp||{}).filter(d=>s.spp[d]["if"]);$("pspp").hidden=!sk.length;
+  if(sk.length){chart("spp",{series:sk.map(d=>({k:"d"+d,label:(ev.storm.includes(+d)?"storm ":"quiet ")+ev.dates[d].slice(5),y:s.spp[d]["if"],c:ev.storm.includes(+d)?C.storm:C.quiet,dash:!ev.storm.includes(+d)})),ylabel:"3D RMS (m)",unit:"m"})}
+  let h="<table><thead><tr><th>Station</th><th>Lat</th><th>Quiet peak</th><th>Storm peak</th><th>Ratio</th><th>Change</th></tr></thead><tbody>";
+  Object.entries(ev.stations).sort((a,b)=>(b[1].lat??-99)-(a[1].lat??-99)).forEach(([n,x])=>{const r=stationStats(ev,x);h+=`<tr tabindex="0" class="${n==sn?"sel":""}" data-s="${n}" aria-label="Open ${n}"><td>${n}</td><td>${x.lat!=null?x.lat.toFixed(1):""}</td><td>${fmt(r.qm)}</td><td>${fmt(r.sp)}</td><td>${rx(r.r)}</td><td>${tag(r)}</td></tr>`});
+  $("tbl").innerHTML=h+"</tbody></table>";$("tbl").querySelectorAll("tr[data-s]").forEach(r=>{const go=()=>{$("st").value=r.dataset.s;S.zoom=null;renderAll();scrollTo({top:0})};r.onclick=go;r.onkeydown=e=>{if(e.key==="Enter")go()}});
+}
+function fillStations(pref){const ev=D.events[$("ev").value];$("st").innerHTML=Object.keys(ev.stations).map(n=>`<option>${n}</option>`).join("");$("st").value=pref&&ev.stations[pref]?pref:(ev.stations.RABT?"RABT":Object.keys(ev.stations)[0])}
+fetch("../data/dashboard.json").then(r=>r.json()).then(j=>{D=j;
+  $("ev").innerHTML=["may2024","aug2024","mar2015","oct2024"].map(k=>`<option value="${k}">${D.events[k].label}</option>`).join("");
+  $("chips").innerHTML=HL.map(([e,s,t])=>`<button class="chip" data-e="${e}" data-s="${s}" aria-pressed="false" type="button">${t}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{$("ev").value=c.dataset.e;fillStations(c.dataset.s);S.zoom=null;renderAll()});
+  const h=Object.fromEntries(location.hash.slice(1).split("&").map(x=>x.split("=")));if(h.event&&D.events[h.event])$("ev").value=h.event;fillStations(h.station||"RABT");
+  $("ev").onchange=()=>{fillStations();S.zoom=null;renderAll()};$("st").onchange=()=>{S.zoom=null;renderAll()};
+  $("log").onchange=e=>{S.log=e.target.checked;renderAll()};$("reset").onclick=()=>{S.zoom=null;renderAll()};
+  renderAll();let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(renderAll,150)});document.body.dataset.ready="1"
+}).catch(e=>{$("sum").textContent="Could not load data/dashboard.json ("+e+"). Open this page through GitHub Pages or a web server, not from disk."});
+</script></body></html>

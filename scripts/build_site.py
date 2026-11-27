@@ -19,7 +19,7 @@ mar = pd.read_csv(f + 'march2015_summary.csv'); T_MAR = tbl(mar.rename(columns={
 T_OCT = tbl(octo.rename(columns={"doy":"day of year","peak":"peak ROTI","quiet_peak_mean":"quiet-day peak (mean)"}))
 BODY = f"""
 <h1>GNSS Ionosphere &amp; Positioning Quality Observatory</h1>
-<p class="small">Egypt-region and Africa case study of the March 2015 and May, August and October 2024 geomagnetic storms, from open IGS/EUREF RINEX data (no login). Version 1.4 (case study). Author: Ayat Fakhry. Every figure is reproduced by the code in this repository.</p>
+<p class="small">Egypt-region and Africa case study of the March 2015 and May, August and October 2024 geomagnetic storms, from open IGS/EUREF RINEX data (no login). Version 1.4.1 (case study). Author: Ayat Fakhry. Every figure is reproduced by the code in this repository.</p>
 <div class="note"><b>What this is.</b> An open, tested Python pipeline that turns daily GNSS observation files into ionospheric irregularity (ROTI), tracking quality and multi-constellation comparisons, and a first storm case study. <b>What it is not.</b> A peer-reviewed result, a validated ionosphere model, or a precise-positioning (PPP) study. Findings below are "consistent with", from one or two events.</div>
 
 <h2>1. Data and method</h2>

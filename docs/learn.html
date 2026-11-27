@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plain-language guide | GNSS Ionosphere Observatory</title>
+<meta name="description" content="What the ionosphere, ROTI, Kp, TEC and positioning error mean, in plain language, and how to read the charts on this site.">
+<meta name="theme-color" content="#12304f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="learn">
+<a class="skip" href="#main">Skip to content</a>
+<div class="top"><div class="in">
+  <a class="brand" href="index.html"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="#fff"/><path d="M3 15c5-9 13-9 18 0" fill="none" stroke="#9fc4ee" stroke-width="2" stroke-linecap="round"/><path d="M6 19c4-6 8-6 12 0" fill="none" stroke="#5f9fe0" stroke-width="2" stroke-linecap="round"/></svg><span>GNSS Ionosphere Observatory</span></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Overview</a><a href="dashboard.html">Dashboard</a><a href="learn.html" aria-current="page">Plain-language guide</a><a href="methods.html">Methods &amp; limits</a><a href="report.html">Report</a><a href="classic/index.html">Classic site</a><a href="https://github.com/ayatfakhry/gnss-iono-observatory">Code</a></nav>
+</div></div>
+<main id="main" class="wrap prose measure">
+  <h1 style="margin-top:32px">A plain-language guide</h1>
+  <p class="lede">No physics background needed. This page explains the few ideas you need to read the charts.</p>
+
+  <h2>The short story</h2>
+  <p>Navigation satellites (GPS, Galileo, BeiDou, together called GNSS) send radio signals down to receivers on the ground. On the way the signals cross the <b>ionosphere</b>, a layer of electrically charged gas starting about 60 km up. Normally this layer slows the signal a little, and receivers can correct for it. During a <b>geomagnetic storm</b>, caused by a burst of material from the Sun, the layer can become patchy and uneven. We looked at how uneven it got over Africa and the Mediterranean during four large storms.</p>
+
+  <h2>The measurements</h2>
+  <dl class="gl">
+    <dt>Kp index</dt>
+    <dd>A 0 to 9 score for how disturbed Earth's magnetic field is, published every 3 hours by GFZ Potsdam. Kp 5 or more is a storm. Kp 8 or 9 is severe. We use it to pick quiet comparison days and to mark the storm.</dd>
+    <dt>TEC (total electron content)</dt>
+    <dd>How much charged gas lies along the signal's path, measured in TECU. Think of it as the thickness of the ionosphere. A smooth global map from CODE gives hourly values.</dd>
+    <dt>ROTI (rate of TEC index)</dt>
+    <dd>How quickly TEC is changing from minute to minute. A calm ionosphere gives small, steady changes. A bumpy one gives jumpy ones. ROTI turns that jumpiness into one number, in TECU per minute. It is a common proxy for small-scale irregularities. It is not a direct measure of signal flicker (scintillation).</dd>
+    <dt>Positioning error (SPP)</dt>
+    <dd>We compute where each station thinks it is, using the satellites' broadcast data, and compare with its known position. The size of the miss is the error. If the ionosphere caused trouble, the error should grow.</dd>
+  </dl>
+
+  <h2>How to read a ROTI number</h2>
+  <p>These are rough rules of thumb for this project, not a standard:</p>
+  <div class="scale card">
+    <span>below 0.1</span><span>Calm. Typical for mid-latitude stations on a normal day.</span>
+    <span>around 0.5</span><span>Moderately bumpy.</span>
+    <span>1 and above</span><span>Strongly bumpy. Rabat on 10 May 2024 reached 1.8.</span>
+  </div>
+  <p style="margin-top:12px">Context matters. Near the equator a strong burst after sunset is <b>normal</b>, so Mbarara on a quiet day can read 2.4. What counts is the difference from that station's own quiet days.</p>
+
+  <h2>Quiet days and storm days</h2>
+  <p>A storm result only means something against a baseline. For each event we picked one to three calm days just before the storm (Kp low) and drew their range as a grey band. We rejected days that turned out partly disturbed: 6 May 2024 and 7 to 8 October 2024. The orange line is the storm day. We compare the <b>highest hourly value between 12:00 and 23:00 UTC</b> on the storm day with the same number on the quiet days.</p>
+
+  <h2>Why UTC, and why does local time matter?</h2>
+  <p>All charts use UTC, the same clock for every station. Sunset happens at different UTC hours in Spain and in Uganda, and the post-sunset burst near the equator follows <em>local</em> time. When you hover over a chart, the tooltip also shows the approximate local solar time at that station.</p>
+
+  <h2>Words we use carefully</h2>
+  <dl class="gl">
+    <dt>&ldquo;Consistent with&rdquo;</dt>
+    <dd>The data fit an explanation but do not prove it. With four events we cannot rule out coincidence, other drivers, or things we did not measure.</dd>
+    <dt>&ldquo;Not reproduced&rdquo;</dt>
+    <dd>A pattern from one storm did not appear in another. This is a real finding, and it is why the May spike should not be treated as typical.</dd>
+    <dt>&ldquo;Null result&rdquo;</dt>
+    <dd>We looked for an effect and did not find one with this method (for example, no extra positioning error). It does not prove no effect exists.</dd>
+  </dl>
+
+  <h2>Questions people ask</h2>
+  <h3>Would a storm like this affect my phone's GPS?</h3>
+  <p>This study cannot say. We tested one method, dual-frequency positioning at three stations, and saw no measurable extra error. We did not test phones, single-frequency receivers, or high-precision methods.</p>
+  <h3>Why is there nothing from Egypt?</h3>
+  <p>We looked for openly downloadable Egyptian station data and found none (the national institute lists 14 stations but offers no open download we could use). The nearest stations are on Crete, Cyprus, in Israel and in Turkey. If you can share open Egyptian data, the pipeline can process it.</p>
+  <h3>Why only four storms?</h3>
+  <p>Each storm needs matching station data, a Kp record and clean quiet days, and the processing is slow on one computer. Four is enough to show that storms differ. It is not enough to say what a typical storm does.</p>
+  <h3>Can I reuse the charts and numbers?</h3>
+  <p>Yes, under the MIT licence for the code, with credit to the data providers (IGS, EUREF, GFZ Potsdam, CODE). The dashboard has a CSV download for each station. Please keep the limitations with the numbers.</p>
+
+  <p style="margin-top:28px"><a class="btn line" href="dashboard.html">Open the dashboard</a> <a class="btn line" href="methods.html">Methods and limits</a></p>
+</main>
+<footer><div class="wrap"><p>Author: Ayat Fakhry. MIT licence. <a href="https://github.com/ayatfakhry/gnss-iono-observatory">Source code</a></p></div></footer>
+</body>
+</html>
