@@ -21,7 +21,7 @@ window.SITE = {
     may2024: {
       label: "May 2024 storm", name: "May 2024 storm", short: "10 May 2024", featured: "RABT", verdict: ["up", "Spike at mid-latitudes"],
       lede: "The most striking of the four. Over Morocco and Spain the evening signal became far bumpier than on the quiet days before.",
-      saw: ["Rabat (Morocco): evening peak 1.8 against about 0.07 on quiet days, roughly 25 times higher. GPS, Galileo and BeiDou all show it.",
+      saw: ["Rabat (Morocco): evening peak 1.82 against 0.04 to 0.15 on quiet days, so 12 times the worst quiet day. GPS, Galileo and BeiDou all show it.",
         "Yebes (Spain): 0.29 against 0.04.",
         "At the five equatorial stations the post-sunset peak was about 40 to 60 percent lower than on quiet days.",
         "Hartebeesthoek (South Africa) rose late in the day (0.15 against 0.03) and was still rising at midnight UTC."],
