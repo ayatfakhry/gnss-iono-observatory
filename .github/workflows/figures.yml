@@ -5,6 +5,8 @@ on:
   push:
     paths:
       - '.github/workflows/figures.yml'
+      - 'docs/report.html'
+      - 'figures/*.csv'
 
 permissions:
   contents: write
