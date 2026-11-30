@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gnssobs"
+version = "2.0.0"
+description = "GNSS ionosphere and positioning quality observatory: TEC, ROTI, gradients and positioning error from raw carrier phase"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Ayat Fakhry"}]
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "georinex>=1.16",
+    "hatanaka>=2.8",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://ayatfakhry.github.io/gnss-iono-observatory/"
+Repository = "https://github.com/ayatfakhry/gnss-iono-observatory"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
