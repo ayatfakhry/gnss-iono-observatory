@@ -787,7 +787,8 @@ table.t{border-collapse:collapse;font-size:13px}table.t td,table.t th{padding:3p
 </table>
 <ul>
 <li><b>The background gradient is 1 to 10 mm/km</b> at these latitudes, which is enough to matter for a baseline of tens of kilometres that has no ionosphere model. The largest hourly value in the set is 15.2 mm/km at Rabat on 10 October 2024, about 46 cm over 30 km.</li>
-<li><b>It does not rise systematically on storm evenings.</b> The median is unchanged at 1.8 mm/km, and only 31 percent of stations in May, 15 percent in August and 8 percent in October reach 1.5 times their quiet level (check C7).</li>
+<li><b>It does not rise systematically on storm evenings.</b> The median is unchanged at 1.8 mm/km (95% interval 1.2 to 2.1, bootstrap over stations), and only 31 percent of stations in May, 15 percent in August and 8 percent in October reach 1.5 times their quiet level (check C7).</li>
+<li><b>A second analysis centre gives the same picture.</b> Repeating the gradient from ESA/ESOC final maps instead of CODE changes the median by a factor of 0.87, and vertical TEC differs by 2.4 TECU RMS at these stations. That is agreement between two independent analyses, not agreement with truth; it was added after the declared checks and is reported as post-hoc.</li>
 <li><b>At Rabat the gradient was lower on 10 May than on the quiet days</b> (3.1 against 3.9 mm/km) while ROTI rose twelvefold. The irregularity signature is small-scale and sits below the resolution of a 2.5 by 5 degree map, so a gradient product built from these maps would not have flagged that evening. This is a limit of map-based monitoring, not evidence of a quiet ionosphere.</li>
 </ul>
 
@@ -806,7 +807,7 @@ PYTHONPATH=src python -m pytest -q
 PYTHONPATH=src python -m gnssobs.pipeline --stations RABT00MAR --doys 131 --out data
 PYTHONPATH=src python -m gnssobs.multi --stations RABT00MAR --doys 131 --out data
 PYTHONPATH=src python -m gnssobs.report
-PYTHONPATH=src python -m gnssobs.gradient
+python -m gnssobs.gradient
 PYTHONPATH=src python scripts/build_results.py</pre>
 <p class="small">Data: IGS and EUREF via igs.bkg.bund.de; Kp: GFZ Potsdam. Please cite the IGS/EUREF networks and GFZ when reusing results.</p>
 </body></html>
