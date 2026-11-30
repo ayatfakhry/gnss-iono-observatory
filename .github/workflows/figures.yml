@@ -1,0 +1,41 @@
+name: figures and report
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/figures.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: install
+        run: |
+          pip install -r requirements.txt
+          pip install -e .
+      - name: gradient table and figure from the maps in data/ionex
+        run: |
+          python -m gnssobs.gradient
+          cp figures/gradient_events.png figures/gradient_events.svg docs/
+      - name: rebuild the PDF from the report page
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq wkhtmltopdf
+          wkhtmltopdf --enable-local-file-access --quiet docs/report.html report.pdf
+      - name: commit the rebuilt files
+        run: |
+          git config user.name "Ayat Fakhry"
+          git config user.email "ayatfakhry@users.noreply.github.com"
+          git add data/gradient_hourly.csv figures/ docs/gradient_events.png docs/gradient_events.svg report.pdf
+          if git diff --cached --quiet; then echo "nothing changed"; else
+            git commit -m "Rebuild the gradient table, the figure and the report from data [skip ci]"
+            git push
+          fi
