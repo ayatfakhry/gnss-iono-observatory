@@ -42,7 +42,7 @@
   <p class="mute measure">Each card shows one station: the line is the storm day, the grey band is the quiet-day range. Open one to explore every station.</p>
   <div class="grid4" style="margin-top:12px">
     <a class="card ev" href="dashboard.html#event=mar2015&amp;station=NKLG"><h3>St Patrick's Day storm <span class="tag t-down">weaker evening peak</span></h3><div class="date">17 Mar 2015 &bull; Kp 7.7</div><div class="spark" data-spark="mar2015" data-stn="NKLG" role="img" aria-label="Libreville, March 2015"></div><p>The usual post-sunset burst was missing at Libreville, Malindi and Maspalomas.</p><span class="go">Open Libreville</span></a>
-    <a class="card ev" href="dashboard.html#event=may2024&amp;station=RABT"><h3>May 2024 storm <span class="tag t-up">spike</span></h3><div class="date">10 May 2024 &bull; Kp 8.7</div><div class="spark" data-spark="may2024" data-stn="RABT" role="img" aria-label="Rabat, May 2024"></div><p>Rabat reached 1.8 against about 0.07 on quiet days. Nothing near Egypt.</p><span class="go">Open Rabat</span></a>
+    <a class="card ev" href="dashboard.html#event=may2024&amp;station=RABT"><h3>May 2024 storm <span class="tag t-up">spike</span></h3><div class="date">10 May 2024 &bull; Kp 8.7</div><div class="spark" data-spark="may2024" data-stn="RABT" role="img" aria-label="Rabat, May 2024"></div><p>Rabat reached 1.8 against 0.04 to 0.15 on quiet days. Nothing near Egypt on that scale.</p><span class="go">Open Rabat</span></a>
     <a class="card ev" href="dashboard.html#event=aug2024&amp;station=MBAR"><h3>August 2024 storm <span class="tag t-down">weaker evening peak</span></h3><div class="date">12 Aug 2024 &bull; Kp 8.0</div><div class="spark" data-spark="aug2024" data-stn="MBAR" role="img" aria-label="Mbarara, August 2024"></div><p>No spike over the Mediterranean. Mbarara's evening peak almost vanished.</p><span class="go">Open Mbarara</span></a>
     <a class="card ev" href="dashboard.html#event=oct2024&amp;station=RABT"><h3>October 2024 storm <span class="tag t-flat">May result not reproduced</span></h3><div class="date">10 Oct 2024 &bull; Kp 8.7</div><div class="spark" data-spark="oct2024" data-stn="RABT" role="img" aria-label="Rabat, October 2024"></div><p>Quiet days at Rabat already had evening peaks as large as the storm day.</p><span class="go">Open Rabat</span></a>
   </div>
@@ -54,6 +54,39 @@
     <div class="card"><h3>Positioning did not get worse</h3><p style="margin-top:6px">Position fixes made with two signal frequencies showed no measurable extra error on the storm evening at three stations, even at Rabat where the bumpiness was highest. Phones and other receivers were not tested.</p></div>
     <div class="card"><h3>Smooth global maps miss the story</h3><p style="margin-top:6px">Hourly CODE electron-content maps matched the May pattern but not August. How much ionosphere there is does not, by itself, tell you how bumpy it is.</p></div>
   </div>
+
+  <h2 id="checks">What we tested, and what failed</h2>
+  <p class="measure">The rebuild began with seven checks written down in advance, each with a threshold tied to something a positioning user would notice. Two are null tests: they pass when the effect we expected to be absent is absent.</p>
+  <div class="tw" style="margin-top:10px">
+    <table class="checks">
+      <thead><tr><th class="l">Check</th><th class="l">Question</th><th class="l">Result</th><th>Verdict</th></tr></thead>
+      <tbody>
+<!-- CHECKS:BEGIN -->
+<tr><td class="l"><b>C1</b></td><td class="l">Does the May 2024 storm raise evening ROTI at the mid-latitude station Rabat?<div class="small">Rabat peak hourly ROTI, 17-23 UTC, 10 May divided by the largest quiet-day peak</div></td><td class="l"><b>12x</b><div class="small">threshold >= 5x</div></td><td><span class="tag t-down">pass</span></td></tr>
+<tr><td class="l"><b>C2</b></td><td class="l">Is the May enhancement at Rabat present in all three constellations?<div class="small">storm/quiet peak ratio at Rabat for GPS, Galileo and BeiDou</div></td><td class="l"><b>GPS 13x, Galileo 49x, BeiDou 31x</b><div class="small">threshold every system >= 3x</div></td><td><span class="tag t-down">pass</span></td></tr>
+<tr><td class="l"><b>C3</b></td><td class="l">Did the Egypt region see an enhancement on the scale of the Rabat one?<div class="small">largest storm-evening peak among Crete, Cyprus, Nicosia, Bet Shemesh and Istanbul, as a share of the Rabat peak</div></td><td class="l"><b>max 11% of Rabat</b><div class="small">threshold < 20% of Rabat at every station</div></td><td><span class="tag t-flat">null held</span></td></tr>
+<tr><td class="l"><b>C4</b></td><td class="l">Does the mid-latitude evening enhancement repeat in other storms?<div class="small">number of storms (May, Aug, Oct 2024) with any 30-45 degree station reaching 5x quiet</div></td><td class="l"><b>1 of 3</b><div class="small">threshold >= 2 of 3 events</div></td><td><span class="tag t-up">failed</span></td></tr>
+<tr><td class="l"><b>C5</b></td><td class="l">Does dual-frequency (ionosphere-free) positioning degrade on the storm evening?<div class="small">largest relative change in 3D RMS, 17-23 UTC, storm day against quiet day</div></td><td class="l"><b>max 6%</b><div class="small">threshold within 20% at every station</div></td><td><span class="tag t-flat">null held</span></td></tr>
+<tr><td class="l"><b>C6</b></td><td class="l">Does the background TEC level from the maps predict the irregularity change?<div class="small">Spearman rank correlation between VTEC change and peak-ROTI change, all stations and three storms</div></td><td class="l"><b>rho +0.27</b><div class="small">threshold rho >= 0.5</div></td><td><span class="tag t-up">failed</span></td></tr>
+<tr><td class="l"><b>C7</b></td><td class="l">Does the background ionospheric gradient rise on storm evenings?<div class="small">share of stations whose 17-23 UTC median gradient is >= 1.5x quiet, per storm</div></td><td class="l"><b>may 31%, aug 15%, oct 8%</b><div class="small">threshold >= 50% of stations in >= 2 of 3 storms</div></td><td><span class="tag t-up">failed</span></td></tr>
+<!-- CHECKS:END -->
+      </tbody>
+    </table>
+  </div>
+  <p class="small" id="checks-summary" style="margin-top:10px"><!-- CHECKS-SUMMARY:BEGIN -->
+<b>2 effects confirmed, 2 expected nulls held, 3 checks failed</b>, out of 7. The failures are kept in the table: they are the reason the conclusion is narrow.
+<!-- CHECKS-SUMMARY:END --></p>
+  <p class="small">The criteria were fixed at the start of the rebuild, on data that had already been looked at once, so they are not a blind pre-registration. That is stated in <a href="https://github.com/ayatfakhry/gnss-iono-observatory/blob/main/results/criteria.md">results/criteria.md</a>, together with the full numbers and the one criterion that was revised.</p>
+
+  <h2>The ionosphere between two receivers</h2>
+  <p class="measure">One receiver&rsquo;s error is only half the story. In relative positioning two receivers cancel most of the ionosphere by assuming they see the same sky. A horizontal gradient in electron content breaks that assumption: the further apart the receivers, the more of the gradient is left uncancelled, and one TECU is 16 cm of range at L1.</p>
+  <p class="measure" id="grad-nums"><!-- GRADIENT:BEGIN -->
+From the CODE maps, the median evening gradient across the stations is <b>unchanged at 1.8 mm/km</b>, so the background field itself barely moved. The largest hourly value in the set is <b>15.2 mm/km</b> at RABT (10 Oct 2024), which is about 46 cm of unmodelled delay across a 30 km baseline at L1.
+<!-- GRADIENT:END --></p>
+  <img src="gradient_events.svg" alt="Median evening horizontal gradient of vertical TEC at each station, storm day against quiet days, for the three 2024 storms." style="width:100%;height:auto;border-radius:10px;border:1px solid var(--line);margin-top:8px">
+  <p class="small">Gradient of the smooth background field from CODE maps (1 hour, 2.5 by 5 degrees), sampled at each station. A 2.5 degree map cannot resolve the small-scale structure that produces scintillation, so these numbers are a lower bound on what a receiver pair actually sees.</p>
+  <div class="card" style="margin-top:14px"><h3>What that means for a baseline</h3>
+  <p style="margin-top:6px">Gradients of a few mm/km are normal and are what a network RTK service models. What the maps do not show is a storm signature: in May the gradient at Rabat was <i>lower</i> on the storm evening than on quiet days, and only a minority of stations met a 1.5x amplification threshold (check C7). The irregularity spike at Rabat lives below the resolution of a global map, so a gradient product built from these maps would not have warned anyone that evening. That is a limitation of map-based monitoring, not evidence that the ionosphere was calm.</p></div>
 
   <h2>How sure are we?</h2>
   <div class="note" style="margin-top:10px">
