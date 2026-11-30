@@ -106,4 +106,16 @@ def figure(out="figures", summary=None):
     axes[0].set_ylabel("median gradient 17-23 UTC (mm/km at L1)")
     axes[0].legend(fontsize=9)
     plt.tight_layout(); plt.savefig(f"{out}/gradient_events.png", dpi=110)
+    plt.savefig(f"{out}/gradient_events.svg")
     return f"{out}/gradient_events.png"
+
+
+def main():
+    """Build the hourly gradient table and the storm-versus-quiet figure."""
+    t = run()
+    figure(summary=t)
+    return t
+
+
+if __name__ == "__main__":
+    main()
