@@ -101,6 +101,7 @@ the manifest and the files disagree.
 
 ```
 pip install -e .                       # or: pip install -r requirements.txt
+# tested on Python 3.10 and 3.11
 python -m pytest -q                       # 26 tests
 python -m gnssobs.pipeline --stations RABT00MAR --doys 131 --out data
 python -m gnssobs.multi --stations RABT00MAR --doys 131 --out data
