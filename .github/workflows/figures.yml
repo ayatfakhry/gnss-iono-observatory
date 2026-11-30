@@ -25,17 +25,13 @@ jobs:
         run: |
           python -m gnssobs.gradient
           cp figures/gradient_events.png figures/gradient_events.svg docs/
-      - name: rebuild the PDF from the report page
-        continue-on-error: true
+      - name: install wkhtmltopdf
         run: |
+          curl -sSL -o /tmp/wkhtmltox.deb https://github.com/wkhtmltopdf/packaging/releases/download/0.12.6.1-3/wkhtmltox_0.12.6.1-3.jammy_amd64.deb
           sudo apt-get update -qq || true
-          sudo apt-get install -y -qq --no-install-recommends wkhtmltopdf || true
-          if command -v wkhtmltopdf >/dev/null; then
-            wkhtmltopdf --enable-local-file-access --quiet docs/report.html report.pdf
-          else
-            google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
-              --print-to-pdf=report.pdf "file://$PWD/docs/report.html"
-          fi
+          sudo apt-get install -y -qq --no-install-recommends /tmp/wkhtmltox.deb
+      - name: rebuild the PDF from the report page
+        run: wkhtmltopdf --enable-local-file-access --quiet docs/report.html report.pdf
       - name: commit the rebuilt files
         run: |
           git config user.name "Ayat Fakhry"
