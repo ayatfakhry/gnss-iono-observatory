@@ -1,9 +1,9 @@
 <!doctype html><html><head><meta charset='utf-8'><title>GNSS Ionosphere Observatory</title><style>body{font-family:Helvetica,Arial,sans-serif;max-width:900px;margin:24px auto;padding:0 14px;color:#222;line-height:1.45}
-h1{font-size:26px}h2,h3{page-break-after:avoid}h2{margin-top:30px;border-bottom:1px solid #ccc;padding-bottom:4px}img{max-width:100%}
+h1{font-size:26px}h2,h3{page-break-after:avoid}h2{margin-top:30px;border-bottom:1px solid #ccc;padding-bottom:4px}img{max-width:100%;max-height:5.4in;display:block;margin:8px auto}
 table.t{border-collapse:collapse;font-size:13px}table.t td,table.t th{padding:3px 9px;border-bottom:1px solid #ddd;text-align:right}
 .note{background:#f4f4f0;padding:8px 12px;border-left:4px solid #999;font-size:14px}.small{font-size:13px;color:#555}</style></head><body>
 <h1>GNSS Ionosphere &amp; Positioning Quality Observatory</h1>
-<p class="small">Egypt-region and Africa case study of the March 2015 and May, August and October 2024 geomagnetic storms, from open IGS/EUREF RINEX data (no login). Version 1.4.1 (case study). Author: Ayat Fakhry. Every figure is reproduced by the code in this repository.</p>
+<p class="small">Egypt-region and Africa case study of the March 2015 and May, August and October 2024 geomagnetic storms, from open IGS/EUREF RINEX data (no login). Version 2.0.0 (case study). Author: Ayat Fakhry. Every figure is reproduced by the code in this repository.</p>
 <div class="note"><b>What this is.</b> An open, tested Python pipeline that turns daily GNSS observation files into ionospheric irregularity (ROTI), tracking quality and multi-constellation comparisons, and a first storm case study. <b>What it is not.</b> A peer-reviewed result, a validated ionosphere model, or a precise-positioning (PPP) study. Findings below are "consistent with", from one or two events.</div>
 
 <h2>1. Data and method</h2>
@@ -748,7 +748,50 @@ table.t{border-collapse:collapse;font-size:13px}table.t td,table.t th{padding:3p
 </table>
 <p class="small">Mean of the days processed. Not validated against an independent reference.</p>
 
-<h2>10. Limitations (read before citing)</h2>
+<h2>10. What was tested, and what failed</h2>
+<p>Seven checks were fixed before this rebuild, each with a threshold taken from the size of effect a positioning user would notice. Two are null tests: they pass when the effect expected to be absent is absent. Two effects were confirmed, two nulls held, and three checks failed. The failures are part of the result and are not removed.</p>
+<table class='t'><tr><th>ID</th><th>Check</th><th>Result</th><th>Verdict</th></tr><tr><td>C1</td><td style='text-align:left'>Does the May 2024 storm raise evening ROTI at the mid-latitude station Rabat?</td><td>12x</td><td>pass</td></tr><tr><td>C2</td><td style='text-align:left'>Is the May enhancement at Rabat present in all three constellations?</td><td>GPS 13x, Galileo 49x, BeiDou 31x</td><td>pass</td></tr><tr><td>C3</td><td style='text-align:left'>Did the Egypt region see an enhancement on the scale of the Rabat one?</td><td>max 11% of Rabat</td><td>pass</td></tr><tr><td>C4</td><td style='text-align:left'>Does the mid-latitude evening enhancement repeat in other storms?</td><td>1 of 3</td><td><b>fail</b></td></tr><tr><td>C5</td><td style='text-align:left'>Does dual-frequency (ionosphere-free) positioning degrade on the storm evening?</td><td>max 6%</td><td>pass</td></tr><tr><td>C6</td><td style='text-align:left'>Does the background TEC level from the maps predict the irregularity change?</td><td>rho +0.27</td><td><b>fail</b></td></tr><tr><td>C7</td><td style='text-align:left'>Does the background ionospheric gradient rise on storm evenings?</td><td>may 31%, aug 15%, oct 8%</td><td><b>fail</b></td></tr></table>
+<p class="small">Criteria were written on data already analysed once in v1.x, so this is not a blind pre-registration; that caveat and the full numbers are in <code>results/criteria.md</code>. One criterion was revised: a bare ratio test for the Egypt region failed at Bet Shemesh (0.20 against 0.06 TECU/min, 3.1x) where a 0.06 baseline makes a ratio meaningless, so the criterion compares magnitude with the Rabat peak instead.</p>
+
+<h2>11. The ionosphere between two receivers</h2>
+<p>Relative positioning assumes two receivers see the same sky. A horizontal gradient in electron content breaks that assumption, and one TECU is 0.1624 m of range at L1, so a gradient of 6 mm/km leaves about 18 cm unmodelled across a 30 km baseline. The gradient of the CODE maps is computed at every station and converted to mm/km.</p>
+<table class="dataframe t">
+  <thead>
+    <tr style="text-align: right;">
+      <th>event</th>
+      <th>quiet median (mm/km)</th>
+      <th>storm median (mm/km)</th>
+      <th>storm maximum (mm/km)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>May 2024</td>
+      <td>1.80</td>
+      <td>1.80</td>
+      <td>3.30</td>
+    </tr>
+    <tr>
+      <td>August 2024</td>
+      <td>2.40</td>
+      <td>1.20</td>
+      <td>2.40</td>
+    </tr>
+    <tr>
+      <td>October 2024</td>
+      <td>4.20</td>
+      <td>5.30</td>
+      <td>8.20</td>
+    </tr>
+  </tbody>
+</table>
+<ul>
+<li><b>The background gradient is 1 to 10 mm/km</b> at these latitudes, which is enough to matter for a baseline of tens of kilometres that has no ionosphere model. The largest hourly value in the set is 15.2 mm/km at Rabat on 10 October 2024, about 46 cm over 30 km.</li>
+<li><b>It does not rise systematically on storm evenings.</b> The median is unchanged at 1.8 mm/km, and only 31 percent of stations in May, 15 percent in August and 8 percent in October reach 1.5 times their quiet level (check C7).</li>
+<li><b>At Rabat the gradient was lower on 10 May than on the quiet days</b> (3.1 against 3.9 mm/km) while ROTI rose twelvefold. The irregularity signature is small-scale and sits below the resolution of a 2.5 by 5 degree map, so a gradient product built from these maps would not have flagged that evening. This is a limit of map-based monitoring, not evidence of a quiet ionosphere.</li>
+</ul>
+
+<h2>12. Limitations (read before citing)</h2>
 <ul>
 <li>One storm in two seasons, one to three quiet days per baseline, 13 stations in May and 4 in October.</li>
 <li>ROTI is a proxy for irregularities, not a scintillation measurement; the CODE global maps used for the TEC check are smooth (1 hour, 2.5 by 5 degrees) and cannot resolve irregularities</li>
@@ -757,11 +800,13 @@ table.t{border-collapse:collapse;font-size:13px}table.t td,table.t th{padding:3p
 <li>No Egyptian station data are included; the NRIAG network lists 14 stations but no open download was found.</li>
 </ul>
 
-<h2>11. Reproduce</h2>
+<h2>13. Reproduce</h2>
 <pre>pip install georinex hatanaka pandas matplotlib pytest
 PYTHONPATH=src python -m pytest -q
 PYTHONPATH=src python -m gnssobs.pipeline --stations RABT00MAR --doys 131 --out data
 PYTHONPATH=src python -m gnssobs.multi --stations RABT00MAR --doys 131 --out data
-PYTHONPATH=src python -m gnssobs.report</pre>
+PYTHONPATH=src python -m gnssobs.report
+PYTHONPATH=src python -m gnssobs.gradient
+PYTHONPATH=src python scripts/build_results.py</pre>
 <p class="small">Data: IGS and EUREF via igs.bkg.bund.de; Kp: GFZ Potsdam. Please cite the IGS/EUREF networks and GFZ when reusing results.</p>
 </body></html>
