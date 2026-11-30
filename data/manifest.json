@@ -5,8 +5,8 @@
  "files": [
   {
    "path": "data/gradient_hourly.csv",
-   "bytes": 310314,
-   "sha256": "9207e86eb4079eae71173ea7fd835e7a12b531c92bade059532002df235e72b4",
+   "bytes": 310320,
+   "sha256": "f14a9abb40c29115967977af0df17049a3f854f719dd8c1ad799e248fe596fb2",
    "kind": "gradient_hourly",
    "description": "hourly VTEC and horizontal gradient sampled from the CODE maps",
    "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
