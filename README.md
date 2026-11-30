@@ -12,6 +12,7 @@ solution. Free public data, no accounts, MIT licence.
 **Dashboard** https://ayatfakhry.github.io/gnss-iono-observatory/dashboard.html ·
 **Report** [report.pdf](report.pdf) ·
 **Declared checks** [results/criteria.md](results/criteria.md) ·
+**Uncertainty** [results/uncertainty.md](results/uncertainty.md) · **Cross-centre check** [results/validation.md](results/validation.md) ·
 **Quickstart** [notebooks/quickstart.ipynb](notebooks/quickstart.ipynb)
 
 ## The question
