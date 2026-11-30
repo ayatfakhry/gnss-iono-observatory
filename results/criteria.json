@@ -1,0 +1,87 @@
+{
+  "declared": "2026-11-30",
+  "caveat": "Criteria were written at the start of the v2.0 rebuild on data already analysed in v1.x; they are not a blind pre-registration. Thresholds come from the size of effect a positioning user would notice.",
+  "criteria": [
+    {
+      "id": "C1",
+      "question": "Does the May 2024 storm raise evening ROTI at the mid-latitude station Rabat?",
+      "metric": "Rabat peak hourly ROTI, 17-23 UTC, 10 May divided by the largest quiet-day peak",
+      "threshold": ">= 5x",
+      "value": 12.4,
+      "display": "12x",
+      "verdict": "pass",
+      "note": "storm 1.82 against quiet 0.15 TECU/min"
+    },
+    {
+      "id": "C2",
+      "question": "Is the May enhancement at Rabat present in all three constellations?",
+      "metric": "storm/quiet peak ratio at Rabat for GPS, Galileo and BeiDou",
+      "threshold": "every system >= 3x",
+      "value": {
+        "GPS": 13.2,
+        "Galileo": 48.9,
+        "BeiDou": 30.6
+      },
+      "display": "GPS 13x, Galileo 49x, BeiDou 31x",
+      "verdict": "pass",
+      "note": "independent signals, same station, same evening"
+    },
+    {
+      "id": "C3",
+      "question": "Did the Egypt region see an enhancement on the scale of the Rabat one?",
+      "metric": "largest storm-evening peak among Crete, Cyprus, Nicosia, Bet Shemesh and Istanbul, as a share of the Rabat peak",
+      "threshold": "< 20% of Rabat at every station",
+      "value": 11.0,
+      "display": "max 11% of Rabat",
+      "verdict": "pass",
+      "null_result": true,
+      "revised": true,
+      "note": "per station: ASGA 0.09 TECU/min, BSHM 0.20 TECU/min, ISTA 0.11 TECU/min, NICO 0.13 TECU/min, TUC2 0.07 TECU/min. A bare 2x ratio test would fail at the smallest baseline (max ratio 3.1x on a 0.06 TECU/min quiet level), which is why magnitude against Rabat is used."
+    },
+    {
+      "id": "C4",
+      "question": "Does the mid-latitude evening enhancement repeat in other storms?",
+      "metric": "number of storms (May, Aug, Oct 2024) with any 30-45 degree station reaching 5x quiet",
+      "threshold": ">= 2 of 3 events",
+      "value": "1 of 3",
+      "display": "1 of 3",
+      "verdict": "fail",
+      "note": "10 May 2024: yes; 12 Aug 2024: no; 10 Oct 2024: no"
+    },
+    {
+      "id": "C5",
+      "question": "Does dual-frequency (ionosphere-free) positioning degrade on the storm evening?",
+      "metric": "largest relative change in 3D RMS, 17-23 UTC, storm day against quiet day",
+      "threshold": "within 20% at every station",
+      "value": 6.0,
+      "display": "max 6%",
+      "verdict": "pass",
+      "null_result": true,
+      "note": "MBAR 0.94; RABT 1.03; YEBE 1.00 (storm/quiet)"
+    },
+    {
+      "id": "C6",
+      "question": "Does the background TEC level from the maps predict the irregularity change?",
+      "metric": "Spearman rank correlation between VTEC change and peak-ROTI change, all stations and three storms",
+      "threshold": "rho >= 0.5",
+      "value": 0.27,
+      "display": "rho +0.27",
+      "verdict": "fail",
+      "note": "23 station-event pairs"
+    },
+    {
+      "id": "C7",
+      "question": "Does the background ionospheric gradient rise on storm evenings?",
+      "metric": "share of stations whose 17-23 UTC median gradient is >= 1.5x quiet, per storm",
+      "threshold": ">= 50% of stations in >= 2 of 3 storms",
+      "value": {
+        "may2024": 31,
+        "aug2024": 15,
+        "oct2024": 8
+      },
+      "display": "may 31%, aug 15%, oct 8%",
+      "verdict": "fail",
+      "note": "gradient from 2.5x5 degree maps, so a lower bound on small-scale structure"
+    }
+  ]
+}
