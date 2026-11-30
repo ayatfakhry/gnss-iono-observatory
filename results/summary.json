@@ -1,0 +1,58 @@
+{
+  "version": "2.0.0",
+  "generated": "2026-11-30",
+  "stations": [
+    "ADIS",
+    "ALAC",
+    "ASGA",
+    "BSHM",
+    "DJIG",
+    "HRAO",
+    "ISTA",
+    "MAL2",
+    "MALL",
+    "MAS1",
+    "MBAR",
+    "NICO",
+    "NKLG",
+    "RABT",
+    "TUC2",
+    "VILL",
+    "WTZR",
+    "YEBE"
+  ],
+  "n_stations": 18,
+  "n_events": 4,
+  "rabat": {
+    "storm": 1.82,
+    "quiet": 0.15,
+    "ratio": 12.4
+  },
+  "yebes": {
+    "storm": 0.29,
+    "quiet": 0.05,
+    "ratio": 6.2
+  },
+  "gradient": {
+    "median_quiet_mm_per_km": 1.8,
+    "median_storm_mm_per_km": 1.8,
+    "max_mm_per_km": 15.2,
+    "max_station": "RABT",
+    "cm_over_30km": 45.7
+  },
+  "criteria": {
+    "C1": "pass",
+    "C2": "pass",
+    "C3": "pass",
+    "C4": "fail",
+    "C5": "pass",
+    "C6": "fail",
+    "C7": "fail"
+  },
+  "counts": {
+    "pass_": 2,
+    "null_confirmed": 2,
+    "fail": 3,
+    "total": 7
+  }
+}
