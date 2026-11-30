@@ -154,3 +154,11 @@ noscript .err{margin:18px 0}
 .hit.ptr{outline:none}
 .legend2 .lgl{display:inline-flex;align-items:center;gap:6px;flex-wrap:nowrap}.legend2 .grad{width:110px;margin:0;flex:none}
 @media (max-width:560px){.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.chip{white-space:nowrap;flex:none}.ctl .f{flex:1 1 0}.ctl select{min-height:40px;padding:6px 8px;font-size:14.5px}.ctl{padding:7px 0}}
+
+/* checks table: let the question wrap so the verdict column stays visible */
+table.checks{table-layout:fixed}
+table.checks th,table.checks td{white-space:normal;vertical-align:top}
+table.checks th:nth-child(1),table.checks td:nth-child(1){width:52px}
+table.checks th:nth-child(3),table.checks td:nth-child(3){width:180px}
+table.checks th:nth-child(4),table.checks td:nth-child(4){width:96px;text-align:left}
+table.checks .small{font-size:12.5px;line-height:1.35;color:var(--mute)}
