@@ -1,0 +1,2626 @@
+{
+ "generated_for": "GNSS Ionosphere & Positioning Quality Observatory v2.0.0",
+ "note": "Raw RINEX and navigation files are not bundled; they are downloaded by the scripts from the open BKG mirror. Everything here is derived from them.",
+ "count": 291,
+ "files": [
+  {
+   "path": "data/gradient_hourly.csv",
+   "bytes": 310314,
+   "sha256": "9207e86eb4079eae71173ea7fd835e7a12b531c92bade059532002df235e72b4",
+   "kind": "gradient_hourly",
+   "description": "hourly VTEC and horizontal gradient sampled from the CODE maps",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/indices/kp_aug.json",
+   "bytes": 1587,
+   "sha256": "532aa9f67dd7a01bb0b39dd6177d5a938e9d09359cc9070e40b46c28eba16c29",
+   "kind": "other",
+   "description": "processed data",
+   "source": "Kp index, GFZ Potsdam",
+   "source_url": "https://kp.gfz-potsdam.de/"
+  },
+  {
+   "path": "data/indices/kp_mar2015.json",
+   "bytes": 2195,
+   "sha256": "8eafd26af029651ff8199497ed0f07392c143e544298a7dcff7a9a5fc90de587",
+   "kind": "other",
+   "description": "processed data",
+   "source": "Kp index, GFZ Potsdam",
+   "source_url": "https://kp.gfz-potsdam.de/"
+  },
+  {
+   "path": "data/indices/kp_may.json",
+   "bytes": 2011,
+   "sha256": "70c628e3ce01a0c1665263d352067d4858fb689bfbb0a8ea89aaedee58e974f5",
+   "kind": "other",
+   "description": "processed data",
+   "source": "Kp index, GFZ Potsdam",
+   "source_url": "https://kp.gfz-potsdam.de/"
+  },
+  {
+   "path": "data/indices/kp_oct.json",
+   "bytes": 2021,
+   "sha256": "1c6f1169adc552150ee6caf1ca6918029d434ac3734b80392488bab4eda92f79",
+   "kind": "other",
+   "description": "processed data",
+   "source": "Kp index, GFZ Potsdam",
+   "source_url": "https://kp.gfz-potsdam.de/"
+  },
+  {
+   "path": "data/indices/kp_oct_early.json",
+   "bytes": 2563,
+   "sha256": "7bd34538bcc77910b642e904705a11113fe8a36d9b2221e315e537f55b7ff726",
+   "kind": "other",
+   "description": "processed data",
+   "source": "Kp index, GFZ Potsdam",
+   "source_url": "https://kp.gfz-potsdam.de/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20241270000_01D_01H_GIM.INX.gz",
+   "bytes": 344182,
+   "sha256": "5f6273ff79d958d65546ff0d00d57fc0ec0cc922ef6f36f13d75ac7dee43e3e9",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20241280000_01D_01H_GIM.INX.gz",
+   "bytes": 345809,
+   "sha256": "0ece8196476f3a9e0287810a614fe8e32f43e0b2ca1236445f35ee034a1ed4e5",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20241290000_01D_01H_GIM.INX.gz",
+   "bytes": 347234,
+   "sha256": "483858d3cc0b5435c678011ae207c3bda9d91558773a8df8bea94049c6e9de14",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20241300000_01D_01H_GIM.INX.gz",
+   "bytes": 354154,
+   "sha256": "1c50296841a1eefc06a7595d6b42de8c55c47b0d9d7b909b70f4a0861c226165",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20241310000_01D_01H_GIM.INX.gz",
+   "bytes": 368545,
+   "sha256": "a8f7c2b795341b95bc3e23f1f5b7da36931b3b74299f9c76fef7f509b6717d93",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20241320000_01D_01H_GIM.INX.gz",
+   "bytes": 359852,
+   "sha256": "37f5afa86a13e3116ff5c330dc3ae6cb9c02c39ef500d0fd1fae6321763667c8",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20242210000_01D_01H_GIM.INX.gz",
+   "bytes": 326078,
+   "sha256": "0a0ac90dc134691a4a9357a606191097df8b6c9736bcbd7df327d6f2c7624807",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20242220000_01D_01H_GIM.INX.gz",
+   "bytes": 328986,
+   "sha256": "0213b588f47189a2f40faad9b06247ced68a4b34427c3545347d81217106cb05",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20242230000_01D_01H_GIM.INX.gz",
+   "bytes": 329940,
+   "sha256": "537848c9c1ca5822c111051ceb3d4870da255c3738cc44efd417a83f05f6da4b",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20242250000_01D_01H_GIM.INX.gz",
+   "bytes": 338166,
+   "sha256": "ab8408209a1e7c8a92b716678e3d62aa1f2018ef028574c7cf18996840054f36",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20242760000_01D_01H_GIM.INX.gz",
+   "bytes": 352862,
+   "sha256": "e797c948f45faa6269a8443f6fd988d027ecbd47b5416f1812dd4492aa6918d6",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20242770000_01D_01H_GIM.INX.gz",
+   "bytes": 354919,
+   "sha256": "dc4e8a986560a7d959a052773f7852a8fd60dcb1ba9986c4c006fdce46efe439",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20242790000_01D_01H_GIM.INX.gz",
+   "bytes": 353963,
+   "sha256": "3769e261a9046d89037676f54bf4b9e5ff8a9d1fc24d084917dae00969b11d90",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20242840000_01D_01H_GIM.INX.gz",
+   "bytes": 364042,
+   "sha256": "3a6069530a623ca2a5bd6a6dcbabb736a5ca15d904c2ec66b559e6668e118af1",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/ionex/COD0OPSFIN_20242850000_01D_01H_GIM.INX.gz",
+   "bytes": 355137,
+   "sha256": "21fb986285ff1cb472c2f879e7fa5e833d78fb55445ae0981006baed98107e57",
+   "kind": "other",
+   "description": "processed data",
+   "source": "CODE final global ionosphere maps (IONEX), via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS/products/ionex/"
+  },
+  {
+   "path": "data/quality_ADIS_2024127.csv",
+   "bytes": 137,
+   "sha256": "54e550f1eb18a4d8352095e0332d61b161e2f53edeb68e79c076b6a406d5c98f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ADIS_2024128.csv",
+   "bytes": 137,
+   "sha256": "2d52aa3b793fabb14a89298e6a02348e498fc6724049f828e3ad95a7121685be",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ADIS_2024129.csv",
+   "bytes": 137,
+   "sha256": "9a1e67db9b834e6b13cbc57cca3f1bbcb982026ffcbc03dbfc6e40fa1699abee",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ADIS_2024130.csv",
+   "bytes": 137,
+   "sha256": "1230fde08cd7a05b68ff73311ef8ea90dbe7a8c2afbcf2c2e2b9d8095ed80a58",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ADIS_2024131.csv",
+   "bytes": 137,
+   "sha256": "30a1e48abe482c44fc5c4571ef8349b5101fda8bc4f1f96cf32dc5c32018719f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ALAC_2024131.csv",
+   "bytes": 137,
+   "sha256": "c95d4742a27ce57b0d79f3301090511e89d1dd9e6bede139f824d37f1359e6f8",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ASGA_2024128.csv",
+   "bytes": 136,
+   "sha256": "05f7ba82aada27b9af2ff4229e70ea13e2aef151f9f3819b2d49f4e7ac3d0b72",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ASGA_2024129.csv",
+   "bytes": 137,
+   "sha256": "37527ebd6646217fd1b34b4f6fdff516680e1968d4f49ad86330e3dcfc4515f1",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ASGA_2024130.csv",
+   "bytes": 137,
+   "sha256": "a21acf9e278c24784c0d620d703fc2bb9cdbec4eaf06ac3febeefdd01060e028",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ASGA_2024131.csv",
+   "bytes": 133,
+   "sha256": "4226c1d5a2d478bf15f2d195a37549f5ab18f201e24af58af76d1fc75de65be5",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_BSHM_2024127.csv",
+   "bytes": 137,
+   "sha256": "7b2cfe12a5ec8642307402d5da75c74aed28789732d40b6d027cda93c2418853",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_BSHM_2024128.csv",
+   "bytes": 134,
+   "sha256": "6fc030ce07e4b5eecb27f4d3d22e6aae468c0dbe8cd5201c36e4a48c9acc4dd7",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_BSHM_2024129.csv",
+   "bytes": 151,
+   "sha256": "8fa56acebad16974e54f6de39bd7bea46948a4dc868346182f35a15d44b15f2b",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_BSHM_2024130.csv",
+   "bytes": 151,
+   "sha256": "59517e331ee456f7e48016f36af67ca3a08bb86af2eb0d02a9c8d4e7560dad50",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_BSHM_2024131.csv",
+   "bytes": 135,
+   "sha256": "f3fbf1f3ea665ea2fec417f8198c13b2c4ed4055c2c3de76dd35df91eea084f3",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_DJIG_2024127.csv",
+   "bytes": 137,
+   "sha256": "582985785e2ee93c8401380882197ebfe59bf01ede2b6666fe9b5fbd7642edc5",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_DJIG_2024128.csv",
+   "bytes": 133,
+   "sha256": "b228f9b2f2ff7e007d1139bc9b7ce6c5e7e214260c07dbf84f3441041c15f92a",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_DJIG_2024129.csv",
+   "bytes": 135,
+   "sha256": "5ca568e5ccd0351c53e7594215e82fee6a7f473140164de354e28b690589a03c",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_DJIG_2024130.csv",
+   "bytes": 136,
+   "sha256": "e0758383c67988af3720d0bf0bdf994323c613cdc220ca7a9685000a489af92c",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_DJIG_2024131.csv",
+   "bytes": 135,
+   "sha256": "68eb22035ef909681622ce97a234407177bc207bdb563d7155aefb83c4355aa2",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024127.csv",
+   "bytes": 135,
+   "sha256": "0be5ff6f42824157fb24c532de29143adf46062291c9f42164df2aac12605bf3",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024128.csv",
+   "bytes": 134,
+   "sha256": "e1197aa7574098bbb77f1384755b1b7f8368ff96b2e8bc5cd1da13141a042a8d",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024130.csv",
+   "bytes": 151,
+   "sha256": "025f37f50d0c19b0ef9408949376de1ada928e3bc7d41757e2e6a487159be38a",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024131.csv",
+   "bytes": 134,
+   "sha256": "151e8cc11fe1a00ec3297d81c7786359595ba4f47293cc0b638082f1bfa176c0",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024221.csv",
+   "bytes": 135,
+   "sha256": "b255aea2348d648031b75b784c8e2f011ae2cd792dd6e87e5d0fa53e250a870d",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024222.csv",
+   "bytes": 133,
+   "sha256": "66bc01e343120c49d0387315083ca79de59823fdf0cac60f4853c6b9262ca53a",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024223.csv",
+   "bytes": 136,
+   "sha256": "d36ee222d7a66863c3ff35097f695be5c43a8578c66318df267062b431000900",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024225.csv",
+   "bytes": 135,
+   "sha256": "635ded5160945c869894d68390cfdbdf76fb914ab5f995fd659735eb84f03c5b",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024276.csv",
+   "bytes": 135,
+   "sha256": "c2f65c705ef7b4bfe1116eb1a39a59395bc470b511022894a50c1ab395e2e80a",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024277.csv",
+   "bytes": 135,
+   "sha256": "a5c9d37ca4371090609edd99ead517870d5d783e9bb5cf9f49ce08fa4d47a956",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024279.csv",
+   "bytes": 133,
+   "sha256": "c2b7ce92cab2278557f75ee98a4504c55cfd1434f4b2c3cf1136f68744376ce8",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024281.csv",
+   "bytes": 134,
+   "sha256": "54482b2b9d44c80e66116deaf65bf864dff0408964b41ee7efecb2082d11807f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024282.csv",
+   "bytes": 134,
+   "sha256": "a3f116ae31192181760653bed0f5aaa3f486a1f0fe4572b7e76193d49954ca80",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024284.csv",
+   "bytes": 136,
+   "sha256": "2151c19356385db84fbc0453eb8a848c49a0657a9ea773b706ba69206f33c247",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_HRAO_2024285.csv",
+   "bytes": 135,
+   "sha256": "c18d9756c225e251047405b80f4297d26eb634c44f1327d03dc5ca01409316e9",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ISTA_2024127.csv",
+   "bytes": 151,
+   "sha256": "1caa74b20b88798bd7d546f41a5ac57cf63b658cf98df21fddb2c47c63c86af1",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ISTA_2024128.csv",
+   "bytes": 151,
+   "sha256": "5fa70ac7752a4ade56e2b8acdadac4b8d7ae449bb070c97144c3e1cc6d956d02",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ISTA_2024129.csv",
+   "bytes": 151,
+   "sha256": "fe230f2c3c6af375533215184fea228e0ceb9ff1a53ad81385a20fa067cfeb42",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ISTA_2024130.csv",
+   "bytes": 152,
+   "sha256": "62a5f84a7341aba0c2f24ed5511a13f532fd8c52a7cfd1632b0e6e445c93dc9f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_ISTA_2024131.csv",
+   "bytes": 136,
+   "sha256": "b2db190add1a3f29d65a4ab40b6107eff420077cef8bd3f2ce18ba678d520f0d",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MAL2_2024127.csv",
+   "bytes": 133,
+   "sha256": "3de557f1af3d333b9fb1a946fe8fa14b5fd6b55948aaa1c8b654245bb2ba0a7d",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MAL2_2024128.csv",
+   "bytes": 135,
+   "sha256": "7238739f003e9ee9720f49cf47d578455ce283df93b1cd5dd38d068435b12df1",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MAL2_2024130.csv",
+   "bytes": 135,
+   "sha256": "8a6a7b6adcb1d3fbd58ca6ac55b2fb6c0be7276387200408af1b6b7a9bed02cf",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MAL2_2024131.csv",
+   "bytes": 136,
+   "sha256": "20576b6d47c2aa547947e791c7b22a46299f1a829bf28f1ee37d171d949da757",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MALL_2024131.csv",
+   "bytes": 138,
+   "sha256": "898d2cd3c2fa5ab35d197a48e7db23358561379dcc5f767d68b5013cb5eee905",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024127.csv",
+   "bytes": 137,
+   "sha256": "33b66c3834bba1a3bdf5351fdb329766e81a27230ffcee5515bdcef14c7f389f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024128.csv",
+   "bytes": 137,
+   "sha256": "f4a178f59f69c283a5c90c15a1dd1c1baa650ecf5a771e4bf698eddf7148129e",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024129.csv",
+   "bytes": 137,
+   "sha256": "cd1723e209c90616fe4b7dbdd196b57e03f30fae29f9e3ced4644cc06d9f1050",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024130.csv",
+   "bytes": 137,
+   "sha256": "57da652267957bbf3821f3af28422baaf0d41c6d7a81f6561d26b7f5de11ef36",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024131.csv",
+   "bytes": 135,
+   "sha256": "e8c707f3bc4bf9d2d5c4342ccfdc62fc1290a943ecbc9dcb6bc93c2ab8e1705a",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024221.csv",
+   "bytes": 138,
+   "sha256": "cebd1a3cc154aa0c642786e4c2968b46eb4fb7ecf1139a1e20496ce4aeb38a30",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024222.csv",
+   "bytes": 138,
+   "sha256": "3385fd544473e1d526e8fe8168a38be4a2a3e7216cbb4e3862b65b4fe00a6269",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024223.csv",
+   "bytes": 136,
+   "sha256": "cf73697f7c8f1997d51954b4aa4878de229b33d733c8b57e54da24166cb83614",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024225.csv",
+   "bytes": 135,
+   "sha256": "01d81c5a2a7672b0557e00b0566fc93375c01287b54ada3f3a72ec0f4d45cefa",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024276.csv",
+   "bytes": 137,
+   "sha256": "2edfbb84b63a217c967e3a73bc62ab6b26c444874d50034e609f62f3b420b6b6",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024277.csv",
+   "bytes": 138,
+   "sha256": "9da5fb7ef146a24995ab1e98044c68cb798b8ac7f6a28121a554c5f3272cadb1",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024279.csv",
+   "bytes": 138,
+   "sha256": "8859ea329aa4608136ad4ad9ccea8c7ed396a3c466546196b565029ad6f6b218",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024281.csv",
+   "bytes": 136,
+   "sha256": "48e062dcf783e1457e0b2eb635f5d1dcf082198e545f1d6d7a0b008338b9b841",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024282.csv",
+   "bytes": 137,
+   "sha256": "bb19347fc91e44134bc978673fdf6dbd2fd1099f8de71928463edc63df567de3",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024284.csv",
+   "bytes": 138,
+   "sha256": "162e380115bccd43ea3d2e1b9904e6f16bcfd22d1688cdb1d804714996545a82",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_MBAR_2024285.csv",
+   "bytes": 136,
+   "sha256": "31ed07ed61ce9a3260bf211a8004bed3c4d5f79f6b1639c5e3a0483372a1bdb5",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NICO_2024127.csv",
+   "bytes": 137,
+   "sha256": "08ab285e986819b178a4ea8a49fd16c69de590d684a1f59fe36663d5b8f6978e",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NICO_2024128.csv",
+   "bytes": 136,
+   "sha256": "fb883fd5bfdbb1e4a1a7a070dc0ef134acf8812c07f4c1c2c76efa6186bd299e",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NICO_2024129.csv",
+   "bytes": 136,
+   "sha256": "83816dca518c8fbf23bb670f381983c1c59c7d43484e25654859b6d81d396c18",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NICO_2024130.csv",
+   "bytes": 135,
+   "sha256": "f083b901bcacc6ca7d04b03f006f9b75fb377d5639b5dc539fc858aea3452872",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NICO_2024131.csv",
+   "bytes": 135,
+   "sha256": "ebea88a1aeb896a0ff82c484c5040d7a9659a9197d5f32a97cfb76b5011049e3",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NICO_2024221.csv",
+   "bytes": 137,
+   "sha256": "afc04bc359af3b81a114020710126e25c15ce9ad1f11fc2816f30ca4954717bd",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NICO_2024222.csv",
+   "bytes": 137,
+   "sha256": "b1773abf02db03a9f382f81a7148406b27ec7f8b3522c31557acc7546c466698",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NICO_2024223.csv",
+   "bytes": 151,
+   "sha256": "0da3a6a31993055e2bdc2e5c00b1a99e6c85c587540edc0e7c7ba3fe811b2d8f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NICO_2024225.csv",
+   "bytes": 136,
+   "sha256": "127146fbd0aaf7df2441eef4d540dd4caaba5af570bfbb85217ccf11ae5518c1",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NKLG_2024127.csv",
+   "bytes": 137,
+   "sha256": "a21fda00530404bae54ac2dd36edc4cf694f420902871d99e043485eb9e57259",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NKLG_2024128.csv",
+   "bytes": 136,
+   "sha256": "c80c5b747816332d582a5e673e4cb569ae0843296f08ecebfa8abe8f2d2ca892",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NKLG_2024130.csv",
+   "bytes": 137,
+   "sha256": "4335e974574f38e6adc3c1fbd49eb9c256d9b0e1b70b3e7134f67033ffc9fdd9",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_NKLG_2024131.csv",
+   "bytes": 137,
+   "sha256": "7756c2712fbd123b7b1a723416fd309e83f038ab37b6fe9163cfce6699192cfb",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024127.csv",
+   "bytes": 137,
+   "sha256": "94ded382215f334dafa2aae3404994464aee5100a4ec9ce6a62f8ff56d683af9",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024128.csv",
+   "bytes": 136,
+   "sha256": "99772ab4e90f44d418efa6c5d09857111bc383127de742de2b1f432be0c5af95",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024129.csv",
+   "bytes": 135,
+   "sha256": "de6020c62e4ce26525792c75068b19d41088dbd69d0aab931bdbb73bbc020942",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024130.csv",
+   "bytes": 136,
+   "sha256": "e9a2b5cc92eddef4b0a9e2c867a2e5e93b710206e2b0532382f7a07e985122bf",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024131.csv",
+   "bytes": 151,
+   "sha256": "be55939dc9caf8d2fffb9234e3d623e700d9c93d1596ddbb717d08a7af424335",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024221.csv",
+   "bytes": 137,
+   "sha256": "a9ed37dff65791680f7841e3b1ec4f67ec344a4a8ebd1242a0fac4bbd96087af",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024222.csv",
+   "bytes": 137,
+   "sha256": "4582d373c0c6dc9bb36de85b5198b58f544fb52b9b0cd4650e854a6c07de0f8d",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024223.csv",
+   "bytes": 137,
+   "sha256": "bb44999544238fbfac7dd6a9ce2888a45c4ed74a6277fa44cc762a9173ba224e",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024225.csv",
+   "bytes": 136,
+   "sha256": "162644c7b1c2cae2f12bd04cfdd94e661ce14e54fd3e5ea4ab03c5f5c1cc478b",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024276.csv",
+   "bytes": 137,
+   "sha256": "2c3d66bec520608649b4db898c8e3d1dadebb3fa34092f48eb2052cf879a6297",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024277.csv",
+   "bytes": 137,
+   "sha256": "42faf23ec28f7f5c193a6ba59af0a487a1bd0b567d2484ebd0bdc747de70fb04",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024279.csv",
+   "bytes": 137,
+   "sha256": "cf51d9817cd7638d92fe88ee8ee85d161d8938deafd2ed6c8284754105c3a33f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024281.csv",
+   "bytes": 135,
+   "sha256": "bb4aee6f08feb8aa0dc0435db170f34e9ed9cac9df4b1acdd404b7bb61e45144",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024282.csv",
+   "bytes": 137,
+   "sha256": "06451499bc01d09b343c777775fc03afd82cde4f6fb25ef880b19a195cd9ef52",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024284.csv",
+   "bytes": 136,
+   "sha256": "15a739b9867d794ef518e24cc7739f9fd7606453bc0f61c5bab05448459d221f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_RABT_2024285.csv",
+   "bytes": 151,
+   "sha256": "710df69731a32e0e388a4ad2daad428e3f0a3d46363622f1a36758c9e824bb12",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_TUC2_2024128.csv",
+   "bytes": 137,
+   "sha256": "a27091c24f420740557f0ddb581f7bc04426fdda27831e929a017656a1b67a1a",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_TUC2_2024129.csv",
+   "bytes": 136,
+   "sha256": "4ba0a7274ac2e5f82c013a00d261e209f9c0196237c6bdbe3857eff95b85a9f0",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_TUC2_2024130.csv",
+   "bytes": 135,
+   "sha256": "8803a3ab93576f604dd227af4a0caade31ddf358053c003da34a30116293d2ca",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_TUC2_2024131.csv",
+   "bytes": 137,
+   "sha256": "1faad605f5613805f70028de840c0c4c910ec38406a7a450304cd649fcc3c28b",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_TUC2_2024221.csv",
+   "bytes": 137,
+   "sha256": "bca8de0da505dfd99e2e121ed1eb5be1c5a66bb7c64f3afc5d5d04678f7765c5",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_TUC2_2024222.csv",
+   "bytes": 137,
+   "sha256": "47a50684075b464347e4c06429c62e819fdaf18b852046ed25ea2b2963bf9b84",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_TUC2_2024223.csv",
+   "bytes": 137,
+   "sha256": "1afe4fb1dc1a9de844a1f4c7876e63e4a30b21b5c8424b0846f6da72bcccbee6",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_TUC2_2024225.csv",
+   "bytes": 135,
+   "sha256": "30178fd520c3f2817cab9d8d03cf7f38ac032f6435f2e8ff80a030285b768b91",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024127.csv",
+   "bytes": 137,
+   "sha256": "df9558523fd7fcb8201939228b482f92ba43efacde0fc8ff84e4762d732d4fcc",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024128.csv",
+   "bytes": 138,
+   "sha256": "97e539cd328b0bca88ce3d4a0e869a8af82cd6329ad546f04f288b1490bf859f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024129.csv",
+   "bytes": 138,
+   "sha256": "0f6b7dfd9e343a5ac544676281e8e2c7712c767505070ea2f80a25c20a356387",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024130.csv",
+   "bytes": 137,
+   "sha256": "bd04ba3d23070f1782675bd329674551e216658a01871c2c33113d3dd6e4e5cb",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024131.csv",
+   "bytes": 137,
+   "sha256": "b35b32851e1d26e441bd91111777d3bbcddf876233c93d8019757e4108988aa7",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024221.csv",
+   "bytes": 137,
+   "sha256": "f041bb00ff997412f65df228667365e55e8e9f0a5c1c5da477e7c250d5e2b769",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024222.csv",
+   "bytes": 137,
+   "sha256": "02b0b4e905662c86e88a866833399807734f04c6011ad8406e87c411026ff2aa",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024223.csv",
+   "bytes": 136,
+   "sha256": "d5f047d8958de792c0640e5533bb262d6e3399ad0ef0429fb0ac41565777dbc9",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024225.csv",
+   "bytes": 137,
+   "sha256": "07d7d468e463a1f92edda55f80a592c38f8c87ee25f0e342dfb3830276b2ba2d",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024276.csv",
+   "bytes": 137,
+   "sha256": "deb35c77db02324b3087b79d321b8e2c575928f6c2f127c8dc19920ea6163e2f",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024277.csv",
+   "bytes": 137,
+   "sha256": "33188132c52db91d7c4aa1eb67b9419f0b26ff0e60b98d93f4c888f37995bf93",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024279.csv",
+   "bytes": 136,
+   "sha256": "49d569bc91893662b5d1df52e55d0f7d7e7d5fc8bfa3e666955ee2aeb9d08663",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024281.csv",
+   "bytes": 137,
+   "sha256": "c30bda0c330be474f269c20994a3bcf6139b231035cdd9287e4189e122901553",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024282.csv",
+   "bytes": 136,
+   "sha256": "478b6f249a8abb76e6d2cd3d94d9aa318b9bda6e647dda45c6d0c3f1c97c491a",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024284.csv",
+   "bytes": 137,
+   "sha256": "2df53553cca3bb8ded6af47407a0002d2ed3245ab477a746f46b9739edde9275",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/quality_YEBE_2024285.csv",
+   "bytes": 137,
+   "sha256": "105360691b79457f79c4859cfd26b4480294de7d25463ccb683b04af24187c06",
+   "kind": "quality",
+   "description": "daily tracking-quality metrics per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ADIS_2024127.csv",
+   "bytes": 1117,
+   "sha256": "372bb14c56c7635f4e3a13a67066ff1270105053e5cb9005023024ef9b3f7c22",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ADIS_2024128.csv",
+   "bytes": 1116,
+   "sha256": "7a733be5f9593ba04beb48f27b807dced1c6b0d27c1b78f0c164d26f7b301958",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ADIS_2024129.csv",
+   "bytes": 1115,
+   "sha256": "3be8caec2fe48bc24567f657c35108a9e19834cc11fb3452d538d9acc52b23a7",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ADIS_2024130.csv",
+   "bytes": 1121,
+   "sha256": "c9c134f01db9d0d9c46672df0013e70a9294cc26397f4f04f8a5b4378f0b3910",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ADIS_2024131.csv",
+   "bytes": 1119,
+   "sha256": "3305b24cc845f9ff6b560bd4630a6096987aa651c457005247e3a95a4a557979",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ALAC_2024131.csv",
+   "bytes": 1128,
+   "sha256": "71f8a88f4cd3e139045481a55c28157148f535931eeb2e5bc34b109fb02587e9",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ASGA_2024128.csv",
+   "bytes": 1105,
+   "sha256": "1cfc6b8b8e9678602754d5ee66f786635788327fc8659e3d1ce76f414212247c",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ASGA_2024129.csv",
+   "bytes": 1103,
+   "sha256": "724dc96ffd6dac8d4477313aedbe4698aab75d31d9d1bfa6c2fffb7bd9aced18",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ASGA_2024130.csv",
+   "bytes": 1102,
+   "sha256": "f4434d624878010659dad77cfb8c8cda0ff3bb81c45d78c4bb826bac1a7e1f39",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ASGA_2024131.csv",
+   "bytes": 1104,
+   "sha256": "8b5bdb8452ffeeb14567a1c88095fd53c4612ee6dca3ac28f7a558d43c3e8f27",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_BSHM_2024127.csv",
+   "bytes": 1100,
+   "sha256": "0a0a90717fcd52284ce4b706d755ea5cf138ee89c0745dc004d65073f57bb300",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_BSHM_2024128.csv",
+   "bytes": 1102,
+   "sha256": "a6c54f8c7ae735aec8145af8031a20351049f37ddbac4ec2763b60b5d1988cce",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_BSHM_2024129.csv",
+   "bytes": 1463,
+   "sha256": "54100f42cea29aa64f8d745099e1b037c28e0a0866ff103a973a05b3224c4a35",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_BSHM_2024130.csv",
+   "bytes": 1408,
+   "sha256": "db0c33fa56972edf5af625ea1b6a71aa8b6ea07991396675ed8a7233c0dfcc12",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_BSHM_2024131.csv",
+   "bytes": 1101,
+   "sha256": "280c782fe2839f886becb3261eb5f77a28538b675e6af4f851527f5c1da8b8e1",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_DJIG_2024127.csv",
+   "bytes": 1101,
+   "sha256": "979556b0fd64ff7870b552c0eb1111b4e295a0c9b1fb9afa53f8680e79994f0d",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_DJIG_2024128.csv",
+   "bytes": 1098,
+   "sha256": "6ce3e23546dbb5cc4befb5af43a40e3b1693a6fb547da60c79649b3a2c92d0c9",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_DJIG_2024129.csv",
+   "bytes": 1102,
+   "sha256": "0b51f1cdc625aef8a35595a34d901f0aabfaef894ba6aca2a95e68f01cfc884b",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_DJIG_2024130.csv",
+   "bytes": 1090,
+   "sha256": "ab8fbac068ac1cbe714393c8d91b7772ec52b5018fc4d0fd78d1c9e965ffa031",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_DJIG_2024131.csv",
+   "bytes": 1088,
+   "sha256": "cdbe6c795c6c452eec9688831c99e0e6c4cbbdf57411105c4509086176f7167c",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024127.csv",
+   "bytes": 1084,
+   "sha256": "cc4ef172e7a007387fcb6edc4e6dfc6b645e7d8521eadaf0476237911dc1ed99",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024128.csv",
+   "bytes": 1086,
+   "sha256": "27ad72ff0f01a8825d0d854c9ad50d5eed215a4e6bdbb73b431f9f13d2036170",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024130.csv",
+   "bytes": 1474,
+   "sha256": "bb898f36839336d46a1c56aa2771209b97330e256f1803680a8be633b83e3cce",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024131.csv",
+   "bytes": 1084,
+   "sha256": "6f04820b2ded2475ed063d00feed75fcb3077ba731ae1d5f6e5784a711d82ece",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024221.csv",
+   "bytes": 1090,
+   "sha256": "6f94d6d46fe427e4345cbf9178aeef907a50782450307358a5b4b22c4411eb19",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024222.csv",
+   "bytes": 1083,
+   "sha256": "40da6ded150b24d4861f2a0f82d581293d2a801e5fc8470f7513e78b1fac1457",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024223.csv",
+   "bytes": 1104,
+   "sha256": "f66012604f00f4267a7143a0ab7bcf0ec817634db1156e75b21896ae7e870ebc",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024225.csv",
+   "bytes": 1083,
+   "sha256": "c0d490d8542f9d5ff517883877e4662a84f561206d814af81e818907f9ffe482",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024276.csv",
+   "bytes": 1089,
+   "sha256": "c62c7d8c44a00d552c12f8704fb0494a680f85a80b4edc5db55f91fd76e8cb13",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024277.csv",
+   "bytes": 1089,
+   "sha256": "f7cfc1004b013f24bf82f4b7970d44730990406412e774da6128e28b765ff38d",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024279.csv",
+   "bytes": 1084,
+   "sha256": "4caf69505e7ed4303fd23debf31aafc65183755f78fb9fe6f6599375bf35290b",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024281.csv",
+   "bytes": 1084,
+   "sha256": "5c9a91d949fed1af93a8a2e1ad946611f3522c6e622a605a0e9e23a9b1407ca6",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024282.csv",
+   "bytes": 1080,
+   "sha256": "0e48ded9f13e80211599bf3099f814779de58dd79eeb9f248e330a1cf1673932",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024284.csv",
+   "bytes": 1104,
+   "sha256": "e2b83bec036fd739b287dcffc844112e06b89ec3f5248c135dd60436c67aa13e",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_HRAO_2024285.csv",
+   "bytes": 1091,
+   "sha256": "08a0cca34c232e0f02af2d5acad53c4dbedb210b9f7a2b7aa48a89c4ae5283fb",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ISTA_2024127.csv",
+   "bytes": 1477,
+   "sha256": "03db3144f87710394ae93937481fda4b033923b0897150e557a02dc5640d4350",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ISTA_2024128.csv",
+   "bytes": 1484,
+   "sha256": "af516b2e1374295034e650933e3ac998ab3cb42743693d3a723b71b69f0fbc83",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ISTA_2024129.csv",
+   "bytes": 1485,
+   "sha256": "3c8f1e1e91a4563147298703a12de8253432bc6b71aa44c4b834840050271565",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ISTA_2024130.csv",
+   "bytes": 1487,
+   "sha256": "85cc5e7248253ff22a809e1745be7e99c3c200923fbb7d452f72effe44d02f12",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_ISTA_2024131.csv",
+   "bytes": 1120,
+   "sha256": "f28aeff53d689400d137201b2dcc74a92d9ee86f8de6623b80350b80d7533620",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAL2_2015072.csv",
+   "bytes": 740,
+   "sha256": "bd07db40ecb5bd1efb8d003dfb661305b88b27b18141b177c71455f4e9a1e3a9",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAL2_2015073.csv",
+   "bytes": 1050,
+   "sha256": "c37558178d3340657f0773c5ac8d56dbb84e8afc45d06f9048f73b8f7b15d5e7",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAL2_2015074.csv",
+   "bytes": 1051,
+   "sha256": "b4a83a19d6452ba3350c8204cb98b1b7f4f9b457f45c27550ef159a26e9e2de1",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAL2_2015076.csv",
+   "bytes": 1054,
+   "sha256": "b4600695c8ef01241732ca4542d5e6fdbe1e0e31743d616d5e7a0cd0636712ad",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAL2_2024127.csv",
+   "bytes": 1095,
+   "sha256": "69928ca0994f3538f474850181150c56e4db49a732fae92e2cf96e2d70e93955",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAL2_2024128.csv",
+   "bytes": 1091,
+   "sha256": "405a7af4a3aeefbc9f6f42dc83dc0c63e1e33e8a57afc2e025b9fc3003032b12",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAL2_2024130.csv",
+   "bytes": 1092,
+   "sha256": "933584e3dfd946add764a5e5fa16d727da85391eb625e7dcc2e814fd4c283131",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAL2_2024131.csv",
+   "bytes": 1093,
+   "sha256": "e766bf827f652ce6004af22de48d5120192e3dedc1f42717c45ef25aa7e04c8f",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MALL_2024131.csv",
+   "bytes": 1130,
+   "sha256": "34b91047a270e63fb2aa0fe24a1e1841318e29c24db5888ce39421f9465df0c1",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAS1_2015072.csv",
+   "bytes": 1103,
+   "sha256": "6da615a734dee224f99533e0230087b0ae71d57955ef9e3524176ef545335a0b",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAS1_2015073.csv",
+   "bytes": 1103,
+   "sha256": "5fb27fd75f689223c650e58b0a14d204828521006353b0f7b956c7c911e63a21",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAS1_2015074.csv",
+   "bytes": 1103,
+   "sha256": "6362bf12c05dc332a369741da2e9f071f8df191f5de49b14de4143b13fe37474",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MAS1_2015076.csv",
+   "bytes": 1081,
+   "sha256": "9ef6d4f67c1744674981d6d1f0081826502eb2e920cb7e0ec70035fa9b0877d9",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024127.csv",
+   "bytes": 1123,
+   "sha256": "8c1eca5e56ef522d2ad3856f5d50d39905747b0d78c57abda713f14cf52f3ade",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024128.csv",
+   "bytes": 1117,
+   "sha256": "e4328f45d1f60f8e708f0f9c460a83a3ef6e22bbf9da640688fb98e7182a7bb4",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024129.csv",
+   "bytes": 1118,
+   "sha256": "909d1a130145775aa57a5f3ed532551e83e17f4e64c9c05075fbb8e8257dcc91",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024130.csv",
+   "bytes": 1121,
+   "sha256": "a10205e731ba7240706240d68667f2a8d02883a95bd4091747c27eb3e4fb04b3",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024131.csv",
+   "bytes": 1097,
+   "sha256": "4d8617e2c5441fc7edc1f5601af3796f35901d708a63e2cf7d79ea531562062c",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024221.csv",
+   "bytes": 1118,
+   "sha256": "6ce3b70bf37420b9c624fb1bced1c633c5f2a0d0a65f2f7f7c5ac873ff73cc23",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024222.csv",
+   "bytes": 1121,
+   "sha256": "86d39dd901c89d4992fda563c432986abc383f792a14e11deefb704b2c83e30c",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024223.csv",
+   "bytes": 1117,
+   "sha256": "e800d3aff194fd08fa05805f2add7fd0eb829a76ffbab8fd49accd8e83c0c369",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024225.csv",
+   "bytes": 1101,
+   "sha256": "811a45b853ccc2043864bd30a8880f282dee7efbdd28ceb4c7cdf4039e00f3f5",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024276.csv",
+   "bytes": 1115,
+   "sha256": "754dc79e8debc68421d20ddc825785526b409760a3ce3f80a9d43b43f6d4f61d",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024277.csv",
+   "bytes": 1115,
+   "sha256": "8b73208f1f2257bfabb6abebad155ba9e0ab2ba810bf5283dc799c5e9732b735",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024279.csv",
+   "bytes": 1116,
+   "sha256": "bed003d1d70a17d8a4ace9fab84142612f286254aa4f2915f45b36074e3a4912",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024281.csv",
+   "bytes": 1116,
+   "sha256": "60d986857b498b96bb779198f270d4211fd3dcfc4859f025d3d59d07aae25505",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024282.csv",
+   "bytes": 1094,
+   "sha256": "29824f81f988c7267566bdcd74d242e081bc09f86ef06c91baebea9e0e53a8e9",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024284.csv",
+   "bytes": 1110,
+   "sha256": "5c85ea0322c2084a6ce72a1023453659417cea0161a3164420553472f60e1097",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_MBAR_2024285.csv",
+   "bytes": 1102,
+   "sha256": "e47b9206fda7524fa192bf4a8556c169047c1a361da3c374445908b18d0ef92b",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2015072.csv",
+   "bytes": 1099,
+   "sha256": "3406d524216a723dcf8d1c241a5eb314faf334d4e4e5bc0c3b3e60daaea081a5",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2015073.csv",
+   "bytes": 1097,
+   "sha256": "d092c1bda6b2e96938fc2b27177113e903572eb371e03c30e3155e6e9ce9f830",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2015074.csv",
+   "bytes": 1104,
+   "sha256": "26f6f570d1e19f8097dd47ca95cdd017e732f70b2f3835426fa256f97a82825a",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2015076.csv",
+   "bytes": 1101,
+   "sha256": "fa746692698b03e0ed8abe9e5e2a7e0a021458083c7e3d97dc77f503a7c001c7",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2024127.csv",
+   "bytes": 1091,
+   "sha256": "898a63b956f4e0344acc8a870fff7f712bc4710a8ff21d280820d32ee1ddade8",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2024128.csv",
+   "bytes": 1091,
+   "sha256": "09849db8871239dfa70c98bfbf4efd499e6b8eca5219b3a54e0f30b0133c603e",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2024129.csv",
+   "bytes": 1092,
+   "sha256": "ced76e26e50c80824b9289c8227ebffa016b759ee67d66c78c0b75d31d65f649",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2024130.csv",
+   "bytes": 1091,
+   "sha256": "a0ad68e5c3e48db31cb022d7df978c6bc42c856fdb9f90ddf2f054f86e8b2864",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2024131.csv",
+   "bytes": 1096,
+   "sha256": "4d522ca3ebbc0b14be509b9741f7718a7a72027bff71306417c9da30f2cddb8f",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2024221.csv",
+   "bytes": 1117,
+   "sha256": "e03f2bbd3427ea9bc62a3904e9541d414b4b6a0d760e0186980d32b83bdf7ef0",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2024222.csv",
+   "bytes": 1114,
+   "sha256": "2db6cfcfa717e48efeb8a9ae95491fd9d007dc8228f09c80594a112dd909a668",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2024223.csv",
+   "bytes": 1063,
+   "sha256": "9ee1ad7ed797ac6f03176e9fd9fd6ec80f02c7fd06de146a072b507c56143953",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NICO_2024225.csv",
+   "bytes": 1094,
+   "sha256": "d57bdc52070879a752af1e95d23ed8d829a5e65794129f261759fcc91b3acae1",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NKLG_2015072.csv",
+   "bytes": 1093,
+   "sha256": "c437c6d462139fff0b80b7008c99450f8b257043a5fb86af4da37fc9b3c3ebaf",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NKLG_2015073.csv",
+   "bytes": 1096,
+   "sha256": "30e9e580f790338b046630a9822607c5317b5549e8f8b515b2f09fd474f02d99",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NKLG_2015074.csv",
+   "bytes": 1071,
+   "sha256": "e1d8214505eea1d87520929a9d466451c5f2a9d003267f921202bfe6cef10b4b",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NKLG_2015076.csv",
+   "bytes": 1075,
+   "sha256": "4ebf06a4d51e9b4c38ceb377a923c439a19a013ddc7e6c93fbe0a906e4543952",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NKLG_2024127.csv",
+   "bytes": 1094,
+   "sha256": "2a7539bb91ff5e2cda5e5d3457d17c405a779895d60a730b7946b340a21337f3",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NKLG_2024128.csv",
+   "bytes": 1101,
+   "sha256": "d03fd55b2035ca41e6bef5858ed5ba56d07fc9f39a0e58d581067094c9e5d889",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NKLG_2024130.csv",
+   "bytes": 1123,
+   "sha256": "ebc7f67cc4c320c4457efda0ef938ecd303e0cd6b02df2ffb61ea973612c51c6",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_NKLG_2024131.csv",
+   "bytes": 1117,
+   "sha256": "d131fa410f585c68686742035e08d3c5d21eb46b2a731046978b0ac1b6871e86",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024127.csv",
+   "bytes": 1121,
+   "sha256": "eb6b1971dc33a27ee47feee12d9ba7efe81e474382cd10756b3a540b89934721",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024128.csv",
+   "bytes": 1107,
+   "sha256": "22196abda3d5ef8cdd935c52f58c2f5142771b72e5b71d0c8c7bf69d0424c098",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024129.csv",
+   "bytes": 1107,
+   "sha256": "292e44d1166c26f5917a32bca399366674347f501ac3f579d291554e31111034",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024130.csv",
+   "bytes": 1105,
+   "sha256": "8e8b80f19283248014866f85d4c71983ed4fce0b67528e7a2154d936007efd52",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024131.csv",
+   "bytes": 1460,
+   "sha256": "cba42339cfd318f3c35e4da0504bee8a157b7dd24b13d0ed571633312c686e91",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024221.csv",
+   "bytes": 1103,
+   "sha256": "702085b957cf28c0efd31be004692e233efaef12694ee95cdba2fbd7c9a8f738",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024222.csv",
+   "bytes": 1108,
+   "sha256": "66edf8a65de57621d0dc5f0e57fc9966aee6c05dcf129880b325e0d3302c8dc1",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024223.csv",
+   "bytes": 1112,
+   "sha256": "97e09b16a8ce9bce7e7713c9c505a56400b4b7d13caec2f234fa5a1efcff29e3",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024225.csv",
+   "bytes": 1103,
+   "sha256": "6e32c9deb0b9b1fac6f2e7ce0d46b409bd65f41b3f87844edc2a273a74734bc5",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024276.csv",
+   "bytes": 1125,
+   "sha256": "d85b53d14ec136440b78abcd626d4dbc012af4bca8a8ea69ae996a7a715a56e7",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024277.csv",
+   "bytes": 1117,
+   "sha256": "99d8caf1ef2fe1fc13a569e105b8132784d2e79420c35d6af9221cff6b4a3a6d",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024279.csv",
+   "bytes": 1124,
+   "sha256": "fd756875e0c7e8f77a832372caa4e97b4a5ed692595e09353917d8e7d2a4f036",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024281.csv",
+   "bytes": 1106,
+   "sha256": "d86394ddb921f9ec23b389aa4be0a12d28712fb4e563683e478deb899d5ac93b",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024282.csv",
+   "bytes": 1106,
+   "sha256": "438309e47e8a82df51583d55dc5795088d38e9dda513802b59203c3c5d15df50",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024284.csv",
+   "bytes": 1105,
+   "sha256": "23ed780822db8675f961defba163f8f43e544779ba6a826bcb173bf81841f1e6",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_RABT_2024285.csv",
+   "bytes": 1464,
+   "sha256": "7d3879458d1a787f6a82ba774c48a4a6e2bc73b3cf2024094b2e92d44103c6d8",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_TUC2_2024128.csv",
+   "bytes": 1102,
+   "sha256": "c3785cbb75ad11bbbf1c3b77755afd8a6fc276b2729480b80f43fc271f9d0d4d",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_TUC2_2024129.csv",
+   "bytes": 1104,
+   "sha256": "2d02c7e206dd2a58e4d98ab396ca24a17c896961d1ffc75acd500bd4876d6eb1",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_TUC2_2024130.csv",
+   "bytes": 1127,
+   "sha256": "d99d0b6b2354e67c19d18c46fcbd25d5b1171041a9f6aff80dbf7f15663d65eb",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_TUC2_2024131.csv",
+   "bytes": 1125,
+   "sha256": "2bcc2fc48e3921c5b7d774b44fef4f2f8673384421cc439cdfedebdde3e0eef4",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_TUC2_2024221.csv",
+   "bytes": 1121,
+   "sha256": "3da6bc35da5a85819385a654045c398261401ed6e9ad117dc6e03a68c977f016",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_TUC2_2024222.csv",
+   "bytes": 1129,
+   "sha256": "3c923c15630644ec6fa3e593101073553b51a9fc4f5a6e2e66e9f3bf4d1e109a",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_TUC2_2024223.csv",
+   "bytes": 1125,
+   "sha256": "c5ef5f960ef6bbfc5bd4cfea70590d921993afea2c3fba61d45e579f8585a5c6",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_TUC2_2024225.csv",
+   "bytes": 1099,
+   "sha256": "3958ef15f70106cbd73268a5a283cd8b80afcc96963713d8aa14cd10423162e6",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_VILL_2015072.csv",
+   "bytes": 1063,
+   "sha256": "2f4400bd11824ee9c593548d9612fbba2a4931ceb414f4861d695b8045799221",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_VILL_2015073.csv",
+   "bytes": 1061,
+   "sha256": "878e1d477581c104f51bed4fbeacf4cdcb1bba6edc558db21cc02668ccfbe60e",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_VILL_2015074.csv",
+   "bytes": 1063,
+   "sha256": "8e82016075fcabd1ec79ee0f50c481433ae682db62e299be9c11bfc867e027e0",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_VILL_2015076.csv",
+   "bytes": 1054,
+   "sha256": "0cb260d75970a659d9da59f1ba69df0b3af8e37038fa4abec7e5f300a20b6bec",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_WTZR_2015072.csv",
+   "bytes": 1078,
+   "sha256": "c21b8d103f1f326f677f62d69ac2c9def1a5de413d11494fe80c39ceb217f288",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_WTZR_2015073.csv",
+   "bytes": 1075,
+   "sha256": "a86ac0a16c29e7e1a20df007a026e709397feca407c3e92bfb9a673e1534d8e4",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_WTZR_2015074.csv",
+   "bytes": 1075,
+   "sha256": "7f6bbcc51e4dcd7eb1cfe86a6b6035bd6f8bbc7f5c94046071b9bf0bd9a4d12a",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_WTZR_2015076.csv",
+   "bytes": 1077,
+   "sha256": "73c8e0575ecf4f33cfbcaa204b73b7ca1cf4ad79d7a02ed82c2735f1b5323c4d",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024127.csv",
+   "bytes": 1123,
+   "sha256": "a0b4319a209a761a85a94f8e9b8353cdaf671f418eaed938a2febe4cec7ea250",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024128.csv",
+   "bytes": 1127,
+   "sha256": "f47929a8bcbc9b139989950c084d01d05409207380bd40f84142ddf395a8d5d3",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024129.csv",
+   "bytes": 1130,
+   "sha256": "98dcb0ff5a8b8d71b2a0a292c23d2e5a0de9e1b4a8464cf136aeba9282966405",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024130.csv",
+   "bytes": 1134,
+   "sha256": "74ec78a0d944f4e891fa903629f65f49af82009199ade1548c27250c5e153c74",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024131.csv",
+   "bytes": 1126,
+   "sha256": "3d6e57bdb2a852620be8d36d9028edbf8ef400438a3b51e5c757b345d8f85c89",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024221.csv",
+   "bytes": 1135,
+   "sha256": "2e6c702dff1f61f62ab198499a2225c72a72997aea843d9c8aae2e8a54e41f44",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024222.csv",
+   "bytes": 1136,
+   "sha256": "3a5d19f154509d3aebc44fba2ae29a71a67de2c792d001218dfadf253f54b9ba",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024223.csv",
+   "bytes": 1138,
+   "sha256": "c3b5123df50aaf99f48a9ab4dca3d17807eb9d66df09da313c0ce90741018479",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024225.csv",
+   "bytes": 1130,
+   "sha256": "9b5000cdb31e59320944a75bdd9d59aa3f3bd8ebc44700f96f3ef6a4f8271566",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024276.csv",
+   "bytes": 1134,
+   "sha256": "706f18e9547c9f5e5dbd687a1c624ecb648d8eac43d71196a62fc59a85f7d548",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024277.csv",
+   "bytes": 1128,
+   "sha256": "9c8563884dc12e39c2fc020fc81e3278441ac5f099fee78c1f7680801fc78e42",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024279.csv",
+   "bytes": 1137,
+   "sha256": "a69fa9f8edc22e05b6b40161505f41a6aa78aa58c93dd5cf479c6cba47067744",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024281.csv",
+   "bytes": 1136,
+   "sha256": "c19d1832fccb38173fbf4a532e4081f8b672e281ba6541681876db9e6a760b4d",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024282.csv",
+   "bytes": 1136,
+   "sha256": "61ecc6fff5afa9b1f8c1223815ef3c662bb62d55c5a4f34cd07410ccc61993b7",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024284.csv",
+   "bytes": 1127,
+   "sha256": "c9bce22717c2099cb32dac6639e65d54d48d56d5024392909647f8e15f68e1eb",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/roti_YEBE_2024285.csv",
+   "bytes": 1134,
+   "sha256": "357302466986c064e2b372242e9a8673bd2ff4c4992913ce63e437726d88d65d",
+   "kind": "roti",
+   "description": "hourly ROTI and tracking quality per station-day, computed from IGS/EUREF RINEX",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_MBAR_2024127.csv",
+   "bytes": 2807,
+   "sha256": "0b9ca80d5eeaa3292d6cdebb9b716165440307e247b3e4621986eb725f1383ee",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_MBAR_2024129.csv",
+   "bytes": 2810,
+   "sha256": "6eb2c3cdbda404d8237aa57abbc2f196049feeb11b78d92eddc8abd9a73b5e13",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_MBAR_2024130.csv",
+   "bytes": 2794,
+   "sha256": "2ffe009491e0bbf1171eabc0578d872f4e410ce8b0f4a0355f3f009c5516a9fd",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_MBAR_2024131.csv",
+   "bytes": 2811,
+   "sha256": "8017a4c454e1d3d91229eff69a961248f7094d370c6a37d8e303829770e8a0d9",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_RABT_2024127.csv",
+   "bytes": 2826,
+   "sha256": "3ab02a82f89d69f87e4d47b7d0e15fd40b4bf5905405ec04d04259cd7b6a1512",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_RABT_2024129.csv",
+   "bytes": 2852,
+   "sha256": "a0e44545b33eff48129d6a6d5c59f4d4a2ff9e8fb62dcde60c8496557d57764d",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_RABT_2024130.csv",
+   "bytes": 2846,
+   "sha256": "a886fcc6ed7e35fe0af7d9e7c2fab2254016f4c8b87fc53c2eb9f52e79b5775c",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_RABT_2024131.csv",
+   "bytes": 2831,
+   "sha256": "640797ea0dde9e6310d71aeec1eeac087442aca348829a2ab3f92c82621bc152",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_YEBE_2024127.csv",
+   "bytes": 2826,
+   "sha256": "385da77c81b9813ef7b7f04ff3797085f1151246b11f2be9ea329758f07e24e4",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_YEBE_2024129.csv",
+   "bytes": 2852,
+   "sha256": "96df8f6f5d39b0ced6b38f8491ab4e52d00ca818bd4ec3e5684f339982daeaae",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_YEBE_2024130.csv",
+   "bytes": 2853,
+   "sha256": "09d8bea4ea87ba0cd558b4bbd18315b5dbc1baa3dbcbae212396a1deef4bf632",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/rotimulti_YEBE_2024131.csv",
+   "bytes": 2839,
+   "sha256": "c6e3920c72b22e2991c72f502c48ec6c8226095162ad4a6b17b133e02c88e08c",
+   "kind": "rotimulti",
+   "description": "hourly ROTI per constellation per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/spp_MBAR_2024129.csv",
+   "bytes": 3192,
+   "sha256": "8b4cee52617340a4a573ad4090e523ee2b74472420fa59e22956481dbe6e82fa",
+   "kind": "spp",
+   "description": "single-point positioning residuals per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/spp_MBAR_2024131.csv",
+   "bytes": 3259,
+   "sha256": "50ea64a62b4aebe966996aa5e3c183a279e2080b172ffd4e2da6a9203e2ef887",
+   "kind": "spp",
+   "description": "single-point positioning residuals per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/spp_RABT_2024129.csv",
+   "bytes": 3136,
+   "sha256": "03e16e716b7196da1af0f350f71f7bcc76916134876c3ee8aa6cbf3f9a140ddd",
+   "kind": "spp",
+   "description": "single-point positioning residuals per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/spp_RABT_2024131.csv",
+   "bytes": 3098,
+   "sha256": "b8d8c3dca6e0d7ec265eed09c15805182db38cbcec348d15fd50e98e75dff36c",
+   "kind": "spp",
+   "description": "single-point positioning residuals per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/spp_YEBE_2024129.csv",
+   "bytes": 3313,
+   "sha256": "cb593d20c6c73c81bd6b98fc45488c878d6239c306cd0446617bbf4512df3a7c",
+   "kind": "spp",
+   "description": "single-point positioning residuals per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  },
+  {
+   "path": "data/spp_YEBE_2024131.csv",
+   "bytes": 3041,
+   "sha256": "978af0d515e724c6729ae3e254ac24ee349d7f74fb634987d2afb42f430b5a80",
+   "kind": "spp",
+   "description": "single-point positioning residuals per station-day",
+   "source": "IGS and EUREF (EPN) daily RINEX via the open BKG mirror",
+   "source_url": "https://igs.bkg.bund.de/root_ftp/IGS"
+  }
+ ]
+}
