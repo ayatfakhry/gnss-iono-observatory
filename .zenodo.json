@@ -3,7 +3,7 @@
   "upload_type": "software",
   "description": "Open Python pipeline that turns daily IGS/EUREF RINEX observations into ionospheric irregularity indices (ROTI), tracking-quality metrics and single-point-positioning checks, with a four-storm case study (March 2015, May, August and October 2024). Uses only open data (BKG mirror of IGS/EUREF, CODE global ionosphere maps, GFZ Kp). Findings are worded as consistent with, not as proof of a mechanism.",
   "creators": [{"name": "Fakhry, Ayat"}],
-  "version": "1.4.1",
+  "version": "2.0.0",
   "license": "mit",
   "keywords": ["GNSS", "ionosphere", "ROTI", "geomagnetic storm", "RINEX", "TEC"],
   "access_right": "open"
