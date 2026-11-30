@@ -1,6 +1,8 @@
 # GNSS Ionosphere & Positioning Quality Observatory
 
 [![tests](https://github.com/ayatfakhry/gnss-iono-observatory/actions/workflows/ci.yml/badge.svg)](https://github.com/ayatfakhry/gnss-iono-observatory/actions/workflows/ci.yml)
+[![python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
+[![licence](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 
 What four geomagnetic storms did to GNSS signals over Africa and the Mediterranean, measured from
 raw carrier phase, checked against independent ionosphere maps, and tested against the position
@@ -97,13 +99,13 @@ the manifest and the files disagree.
 ## Reproduce
 
 ```
-pip install -r requirements.txt
-PYTHONPATH=src python -m pytest -q                       # 26 tests
-PYTHONPATH=src python -m gnssobs.pipeline --stations RABT00MAR --doys 131 --out data
-PYTHONPATH=src python -m gnssobs.multi --stations RABT00MAR --doys 131 --out data
-PYTHONPATH=src python -m gnssobs.report                  # figures and summary tables
-PYTHONPATH=src python -m gnssobs.gradient                # gradient summary
-PYTHONPATH=src python scripts/build_results.py           # criteria and headline numbers
+pip install -e .                       # or: pip install -r requirements.txt
+python -m pytest -q                       # 26 tests
+python -m gnssobs.pipeline --stations RABT00MAR --doys 131 --out data
+python -m gnssobs.multi --stations RABT00MAR --doys 131 --out data
+python -m gnssobs.report                  # figures and summary tables
+python -m gnssobs.gradient                # gradient summary
+python scripts/build_results.py           # criteria and headline numbers
 python scripts/build_dashboard_data.py && python scripts/build_findings.py
 ```
 
