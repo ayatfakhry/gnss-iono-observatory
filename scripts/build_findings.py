@@ -41,7 +41,10 @@ def summary_line(crit, summ):
 def gradient_line(summ):
     g = summ["gradient"]
     q, st = g["median_quiet_mm_per_km"], g["median_storm_mm_per_km"]
-    level = (f'the median evening gradient across the stations is <b>unchanged at {q:.1f} mm/km</b>'
+    unc = json.loads((ROOT / "results" / "uncertainty.json").read_text())["gradient"]
+    ci = (f' (95% interval {unc["median_quiet_mm_per_km"]["lo"]:.1f} to '
+          f'{unc["median_quiet_mm_per_km"]["hi"]:.1f}, post-hoc bootstrap)')
+    level = (f'the median evening gradient across the stations is <b>unchanged at {q:.1f} mm/km</b>{ci}'
              if abs(st - q) < 0.1 else
              f'the median evening gradient across the stations is <b>{q:.1f} mm/km</b> on quiet days and '
              f'<b>{st:.1f} mm/km</b> on the storm evenings')
