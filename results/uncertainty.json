@@ -1,0 +1,234 @@
+{
+ "note": "Post-hoc addition, written after the seven declared checks were evaluated. Percentile bootstrap, 5000 resamples, seed 20261130. Unit: stations for the gradient medians and their ratio (13 stations); hours inside 17-23 UTC for the Rabat ROTI peaks.",
+ "gradient": {
+  "median_quiet_mm_per_km": {
+   "point": 1.78,
+   "lo": 1.22,
+   "hi": 2.1
+  },
+  "median_storm_mm_per_km": {
+   "point": 1.79,
+   "lo": 1.41,
+   "hi": 2.25
+  },
+  "storm_over_quiet": {
+   "point": 1.01,
+   "lo": 0.72,
+   "hi": 1.76
+  }
+ },
+ "roti_rabat": {
+  "storm_peak": {
+   "point": 1.822,
+   "lo": 0.883,
+   "hi": 1.822
+  },
+  "quiet_peak": {
+   "point": 0.146,
+   "lo": 0.037,
+   "hi": 0.146
+  },
+  "ratio": {
+   "point": 12.4,
+   "lo": 6.0,
+   "hi": 47.5
+  }
+ },
+ "per_station_ratio": [
+  {
+   "event": "aug2024",
+   "station": "ADIS",
+   "ratio": 2.66
+  },
+  {
+   "event": "aug2024",
+   "station": "ASGA",
+   "ratio": 0.41
+  },
+  {
+   "event": "aug2024",
+   "station": "BSHM",
+   "ratio": 0.27
+  },
+  {
+   "event": "aug2024",
+   "station": "DJIG",
+   "ratio": 0.91
+  },
+  {
+   "event": "aug2024",
+   "station": "HRAO",
+   "ratio": 0.86
+  },
+  {
+   "event": "aug2024",
+   "station": "ISTA",
+   "ratio": 1.85
+  },
+  {
+   "event": "aug2024",
+   "station": "MAL2",
+   "ratio": 1.15
+  },
+  {
+   "event": "aug2024",
+   "station": "MBAR",
+   "ratio": 0.5
+  },
+  {
+   "event": "aug2024",
+   "station": "NICO",
+   "ratio": 0.44
+  },
+  {
+   "event": "aug2024",
+   "station": "NKLG",
+   "ratio": 0.16
+  },
+  {
+   "event": "aug2024",
+   "station": "RABT",
+   "ratio": 0.3
+  },
+  {
+   "event": "aug2024",
+   "station": "TUC2",
+   "ratio": 0.37
+  },
+  {
+   "event": "aug2024",
+   "station": "YEBE",
+   "ratio": 0.83
+  },
+  {
+   "event": "may2024",
+   "station": "ADIS",
+   "ratio": 1.79
+  },
+  {
+   "event": "may2024",
+   "station": "ASGA",
+   "ratio": 0.85
+  },
+  {
+   "event": "may2024",
+   "station": "BSHM",
+   "ratio": 0.54
+  },
+  {
+   "event": "may2024",
+   "station": "DJIG",
+   "ratio": 1.42
+  },
+  {
+   "event": "may2024",
+   "station": "HRAO",
+   "ratio": 1.88
+  },
+  {
+   "event": "may2024",
+   "station": "ISTA",
+   "ratio": 1.46
+  },
+  {
+   "event": "may2024",
+   "station": "MAL2",
+   "ratio": 1.85
+  },
+  {
+   "event": "may2024",
+   "station": "MBAR",
+   "ratio": 0.64
+  },
+  {
+   "event": "may2024",
+   "station": "NICO",
+   "ratio": 0.89
+  },
+  {
+   "event": "may2024",
+   "station": "NKLG",
+   "ratio": 1.15
+  },
+  {
+   "event": "may2024",
+   "station": "RABT",
+   "ratio": 0.79
+  },
+  {
+   "event": "may2024",
+   "station": "TUC2",
+   "ratio": 1.06
+  },
+  {
+   "event": "may2024",
+   "station": "YEBE",
+   "ratio": 2.15
+  },
+  {
+   "event": "oct2024",
+   "station": "ADIS",
+   "ratio": 1.21
+  },
+  {
+   "event": "oct2024",
+   "station": "ASGA",
+   "ratio": 1.26
+  },
+  {
+   "event": "oct2024",
+   "station": "BSHM",
+   "ratio": 1.17
+  },
+  {
+   "event": "oct2024",
+   "station": "DJIG",
+   "ratio": 0.91
+  },
+  {
+   "event": "oct2024",
+   "station": "HRAO",
+   "ratio": 1.24
+  },
+  {
+   "event": "oct2024",
+   "station": "ISTA",
+   "ratio": 1.37
+  },
+  {
+   "event": "oct2024",
+   "station": "MAL2",
+   "ratio": 0.69
+  },
+  {
+   "event": "oct2024",
+   "station": "MBAR",
+   "ratio": 0.94
+  },
+  {
+   "event": "oct2024",
+   "station": "NICO",
+   "ratio": 1.26
+  },
+  {
+   "event": "oct2024",
+   "station": "NKLG",
+   "ratio": 1.21
+  },
+  {
+   "event": "oct2024",
+   "station": "RABT",
+   "ratio": 1.41
+  },
+  {
+   "event": "oct2024",
+   "station": "TUC2",
+   "ratio": 1.42
+  },
+  {
+   "event": "oct2024",
+   "station": "YEBE",
+   "ratio": 3.03
+  }
+ ]
+}
