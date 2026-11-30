@@ -1,11 +1,11 @@
 """Build docs/report.html from figures/*.csv (docs/index.html is the hand-written landing page, docs/dashboard.html the interactive dashboard). Then: wkhtmltopdf docs/report.html report.pdf"""
-import pandas as pd, html
+import json, pandas as pd, html
 f = "figures/"
 storm = pd.read_csv(f + "storm_summary.csv"); qual = pd.read_csv(f + "quality_table.csv")
 peaks = pd.read_csv(f + "multi_constellation_peaks.csv"); octo = pd.read_csv(f + "october_summary.csv")
 def tbl(df): return df.to_html(index=False, border=0, classes="t", na_rep="–", float_format=lambda x: f"{x:.2f}")
 CSS = """body{font-family:Helvetica,Arial,sans-serif;max-width:900px;margin:24px auto;padding:0 14px;color:#222;line-height:1.45}
-h1{font-size:26px}h2,h3{page-break-after:avoid}h2{margin-top:30px;border-bottom:1px solid #ccc;padding-bottom:4px}img{max-width:100%}
+h1{font-size:26px}h2,h3{page-break-after:avoid}h2{margin-top:30px;border-bottom:1px solid #ccc;padding-bottom:4px}img{max-width:100%;max-height:5.4in;display:block;margin:8px auto}
 table.t{border-collapse:collapse;font-size:13px}table.t td,table.t th{padding:3px 9px;border-bottom:1px solid #ddd;text-align:right}
 .note{background:#f4f4f0;padding:8px 12px;border-left:4px solid #999;font-size:14px}.small{font-size:13px;color:#555}"""
 T_STORM = tbl(storm.rename(columns={"quiet_mean":"quiet mean","storm_mean":"storm mean","quiet_peak":"quiet peak","storm_peak":"storm peak"}))
@@ -16,10 +16,24 @@ aug = pd.read_csv(f + 'august_summary.csv'); ion = pd.read_csv(f + 'ionex_may.cs
 T_AUG = tbl(aug.rename(columns={'quiet_peak_17_23':'quiet peak ROTI 17-23 UTC','storm_peak_17_23':'12 Aug peak ROTI 17-23 UTC','quiet_peak':'quiet daily peak','storm_peak':'12 Aug daily peak','storm_peak_hour':'12 Aug peak hour'}))
 T_ION = tbl(ion.rename(columns={'vtec_quiet_17_23':'VTEC quiet','vtec_storm_17_23':'VTEC storm','roti_peak_quiet':'ROTI quiet','roti_peak_storm':'ROTI storm','vtec_change_pct':'VTEC change %'}))
 mar = pd.read_csv(f + 'march2015_summary.csv'); T_MAR = tbl(mar.rename(columns={'quiet_peak_12_23':'quiet peak 12-23 UTC','storm_peak_12_23':'17 Mar peak 12-23 UTC','quiet_peak':'quiet daily peak','storm_peak':'17 Mar daily peak','storm_peak_hour':'17 Mar peak hour'}))
+crit = json.load(open("results/criteria.json"))
+grad = pd.read_csv(f + "gradient_summary.csv")
+CRIT_ROWS = "".join(
+    f"<tr><td>{c['id']}</td><td style='text-align:left'>{html.escape(c['question'])}</td>"
+    f"<td>{html.escape(c['display'])}</td><td>{'pass' if c['verdict'] == 'pass' else '<b>fail</b>'}</td></tr>"
+    for c in crit["criteria"])
+T_CRIT = ("<table class='t'><tr><th>ID</th><th>Check</th><th>Result</th><th>Verdict</th></tr>"
+          + CRIT_ROWS + "</table>")
+gsum = (grad.groupby("event")[["grad_quiet_med", "grad_storm_med", "grad_storm_max"]]
+        .median().round(1).reindex(["may2024", "aug2024", "oct2024"]))
+gsum.index = ["May 2024", "August 2024", "October 2024"]
+T_GRAD = tbl(gsum.reset_index().rename(columns={"index": "event", "grad_quiet_med": "quiet median (mm/km)",
+                                                "grad_storm_med": "storm median (mm/km)",
+                                                "grad_storm_max": "storm maximum (mm/km)"}))
 T_OCT = tbl(octo.rename(columns={"doy":"day of year","peak":"peak ROTI","quiet_peak_mean":"quiet-day peak (mean)"}))
 BODY = f"""
 <h1>GNSS Ionosphere &amp; Positioning Quality Observatory</h1>
-<p class="small">Egypt-region and Africa case study of the March 2015 and May, August and October 2024 geomagnetic storms, from open IGS/EUREF RINEX data (no login). Version 1.4.1 (case study). Author: Ayat Fakhry. Every figure is reproduced by the code in this repository.</p>
+<p class="small">Egypt-region and Africa case study of the March 2015 and May, August and October 2024 geomagnetic storms, from open IGS/EUREF RINEX data (no login). Version 2.0.0 (case study). Author: Ayat Fakhry. Every figure is reproduced by the code in this repository.</p>
 <div class="note"><b>What this is.</b> An open, tested Python pipeline that turns daily GNSS observation files into ionospheric irregularity (ROTI), tracking quality and multi-constellation comparisons, and a first storm case study. <b>What it is not.</b> A peer-reviewed result, a validated ionosphere model, or a precise-positioning (PPP) study. Findings below are "consistent with", from one or two events.</div>
 
 <h2>1. Data and method</h2>
@@ -89,7 +103,21 @@ BODY = f"""
 {T_QUAL}
 <p class="small">Mean of the days processed. Not validated against an independent reference.</p>
 
-<h2>10. Limitations (read before citing)</h2>
+<h2>10. What was tested, and what failed</h2>
+<p>Seven checks were fixed before this rebuild, each with a threshold taken from the size of effect a positioning user would notice. Two are null tests: they pass when the effect expected to be absent is absent. Two effects were confirmed, two nulls held, and three checks failed. The failures are part of the result and are not removed.</p>
+{T_CRIT}
+<p class="small">Criteria were written on data already analysed once in v1.x, so this is not a blind pre-registration; that caveat and the full numbers are in <code>results/criteria.md</code>. One criterion was revised: a bare ratio test for the Egypt region failed at Bet Shemesh (0.20 against 0.06 TECU/min, 3.1x) where a 0.06 baseline makes a ratio meaningless, so the criterion compares magnitude with the Rabat peak instead.</p>
+
+<h2>11. The ionosphere between two receivers</h2>
+<p>Relative positioning assumes two receivers see the same sky. A horizontal gradient in electron content breaks that assumption, and one TECU is 0.1624 m of range at L1, so a gradient of 6 mm/km leaves about 18 cm unmodelled across a 30 km baseline. The gradient of the CODE maps is computed at every station and converted to mm/km.</p>
+{T_GRAD}
+<ul>
+<li><b>The background gradient is 1 to 10 mm/km</b> at these latitudes, which is enough to matter for a baseline of tens of kilometres that has no ionosphere model. The largest hourly value in the set is 15.2 mm/km at Rabat on 10 October 2024, about 46 cm over 30 km.</li>
+<li><b>It does not rise systematically on storm evenings.</b> The median is unchanged at 1.8 mm/km, and only 31 percent of stations in May, 15 percent in August and 8 percent in October reach 1.5 times their quiet level (check C7).</li>
+<li><b>At Rabat the gradient was lower on 10 May than on the quiet days</b> (3.1 against 3.9 mm/km) while ROTI rose twelvefold. The irregularity signature is small-scale and sits below the resolution of a 2.5 by 5 degree map, so a gradient product built from these maps would not have flagged that evening. This is a limit of map-based monitoring, not evidence of a quiet ionosphere.</li>
+</ul>
+
+<h2>12. Limitations (read before citing)</h2>
 <ul>
 <li>One storm in two seasons, one to three quiet days per baseline, 13 stations in May and 4 in October.</li>
 <li>ROTI is a proxy for irregularities, not a scintillation measurement; the CODE global maps used for the TEC check are smooth (1 hour, 2.5 by 5 degrees) and cannot resolve irregularities</li>
@@ -98,12 +126,14 @@ BODY = f"""
 <li>No Egyptian station data are included; the NRIAG network lists 14 stations but no open download was found.</li>
 </ul>
 
-<h2>11. Reproduce</h2>
+<h2>13. Reproduce</h2>
 <pre>pip install georinex hatanaka pandas matplotlib pytest
 PYTHONPATH=src python -m pytest -q
 PYTHONPATH=src python -m gnssobs.pipeline --stations RABT00MAR --doys 131 --out data
 PYTHONPATH=src python -m gnssobs.multi --stations RABT00MAR --doys 131 --out data
-PYTHONPATH=src python -m gnssobs.report</pre>
+PYTHONPATH=src python -m gnssobs.report
+PYTHONPATH=src python -m gnssobs.gradient
+PYTHONPATH=src python scripts/build_results.py</pre>
 <p class="small">Data: IGS and EUREF via igs.bkg.bund.de; Kp: GFZ Potsdam. Please cite the IGS/EUREF networks and GFZ when reusing results.</p>
 """
 head = f"<!doctype html><html><head><meta charset='utf-8'><title>GNSS Ionosphere Observatory</title><style>{CSS}</style></head><body>"
