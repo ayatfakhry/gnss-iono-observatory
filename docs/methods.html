@@ -17,11 +17,11 @@
 </div></div>
 <main id="main" class="wrap prose">
   <h1 style="margin-top:32px">Methods and limitations</h1>
-  <p class="lede measure">What was measured, how, and what the results cannot tell you. Version 1.4.1, a case study. Not peer reviewed.</p>
+  <p class="lede measure">What was measured, how, and what the results cannot tell you. Version 2.0.0, a case study. Not peer reviewed.</p>
 
   <h2>What the limits are</h2>
   <div class="note"><ul>
-    <li><b>Four events.</b> One storm day each, with 1 to 3 quiet days as baseline. No statistics or uncertainty ranges are computed.</li>
+    <li><b>Four events.</b> One storm day each, with 1 to 3 quiet days as baseline. Uncertainty is given as the range across the quiet days, not as a standard error: three baseline days cannot support a confidence interval and quoting one would be false precision. Ratios use the largest quiet-day peak, the least favourable baseline.</li>
     <li><b>ROTI is a proxy</b> for ionospheric irregularities, not a scintillation measurement. Hourly means hide short bursts.</li>
     <li><b>Consistent with, not proof of.</b> Nothing here establishes cause.</li>
     <li><b>No Egyptian station data.</b> None is openly available. The nearest are Crete (TUC2), Cyprus (ASGA, NICO), Israel (BSHM) and Turkey (ISTA).</li>
@@ -69,6 +69,8 @@
     <li>For each station and event: <em>quiet peak</em> is the mean of each quiet day's highest hourly ROTI between 12 and 23 UTC; <em>storm peak</em> is the same for the storm day. The ratio is storm over quiet.</li>
     <li>Rules of thumb used for the labels: <b>higher</b> if the storm peak is above 0.1, at least 3&times; the quiet average and above every quiet day; <b>lower</b> if the quiet average is above 0.1, the storm peak is at most half of it and below every quiet day; <b>somewhat higher or lower</b> if it is outside the range of the quiet days but short of those factors; otherwise <b>little change</b>. These are project thresholds, not a standard, and they need the storm value to leave the quiet-day range so that a noisy baseline cannot create a false signal.</li>
     <li>SPP: GPS broadcast ephemeris, 5-minute epochs, elevation above 10&deg;, simple troposphere term. Dual-frequency ionosphere-free and single-frequency (no ionosphere model) solutions, compared with the header coordinate.</li>
+    <li>Gradient: the CODE map is sampled at the station and at four points 2.5&deg; north and south and 5&deg; east and west, giving a central difference in TECU per degree. Degrees are converted to kilometres (111.195 km per degree of latitude, scaled by the cosine of latitude in longitude) and one TECU is taken as 0.1624 m of range at L1, so the result is a horizontal gradient in mm/km. Over a baseline of length L the unmodelled delay is the gradient times L.</li>
+    <li>Checks: seven criteria were written before the rebuild, each with a threshold taken from the size of effect a positioning user would notice. The script <code>scripts/build_results.py</code> computes them from the processed CSV files and writes <code>results/criteria.json</code>; a test fails if the site and those files disagree.</li>
   </ol>
 
   <h2>Reproduce it</h2>
@@ -92,7 +94,7 @@ python scripts/build_dashboard_data.py   # writes docs/data/dashboard.json</pre>
   </div>
 
   <h2 id="cite">How to cite</h2>
-  <p class="measure">Fakhry, A. (2026). <em>GNSS Ionosphere &amp; Positioning Quality Observatory</em> (version 1.4.1) [Software]. https://github.com/ayatfakhry/gnss-iono-observatory. No DOI has been minted yet; see <code>CITATION.cff</code> and <code>RELEASE.md</code> in the repository. Please also credit IGS, EUREF, GFZ Potsdam and CODE.</p>
+  <p class="measure">Fakhry, A. (2026). <em>GNSS Ionosphere &amp; Positioning Quality Observatory</em> (version 2.0.0) [Software]. https://github.com/ayatfakhry/gnss-iono-observatory. No DOI has been minted yet; see <code>CITATION.cff</code> and <code>RELEASE.md</code> in the repository. Please also credit IGS, EUREF, GFZ Potsdam and CODE.</p>
 
 </main>
 <footer><div class="wrap"><p>MIT licence. <a href="https://github.com/ayatfakhry/gnss-iono-observatory">Source code</a></p></div></footer>
