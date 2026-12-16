@@ -1,27 +1,37 @@
 {
  "date": "2026-12-14",
  "doy": 348,
- "generated_utc": "2026-12-15T06:55:26",
+ "generated_utc": "2026-12-16T04:31:17",
  "stations": [
   {
    "station": "NICO",
-   "error": "attempt to get argmax of an empty sequence"
+   "peak_roti": 0.06,
+   "peak_hour_utc": 10,
+   "level": "quiet"
   },
   {
    "station": "BSHM",
-   "error": "attempt to get argmax of an empty sequence"
+   "peak_roti": 0.039,
+   "peak_hour_utc": 13,
+   "level": "quiet"
   },
   {
    "station": "TUC2",
-   "error": "attempt to get argmax of an empty sequence"
+   "peak_roti": 0.043,
+   "peak_hour_utc": 12,
+   "level": "quiet"
   },
   {
    "station": "ASGA",
-   "error": "attempt to get argmax of an empty sequence"
+   "peak_roti": 0.045,
+   "peak_hour_utc": 11,
+   "level": "quiet"
   },
   {
    "station": "YEBE",
-   "error": "attempt to get argmax of an empty sequence"
+   "peak_roti": 0.027,
+   "peak_hour_utc": 12,
+   "level": "quiet"
   }
  ],
  "note": "GPS ROTI, elevation > 30 deg, 30 s data. Levels are indicative project thresholds, not a standard. No Kp comparison in this view."
