@@ -1,36 +1,36 @@
 {
- "date": "2026-12-17",
- "doy": 351,
- "generated_utc": "2026-12-18T15:55:52",
+ "date": "2026-12-18",
+ "doy": 352,
+ "generated_utc": "2026-12-19T15:07:58",
  "stations": [
   {
    "station": "NICO",
-   "peak_roti": 0.077,
-   "peak_hour_utc": 9,
-   "level": "quiet"
-  },
-  {
-   "station": "BSHM",
-   "peak_roti": 0.193,
-   "peak_hour_utc": 18,
-   "level": "quiet"
-  },
-  {
-   "station": "TUC2",
-   "peak_roti": 0.043,
-   "peak_hour_utc": 12,
-   "level": "quiet"
-  },
-  {
-   "station": "ASGA",
-   "peak_roti": 0.041,
+   "peak_roti": 0.054,
    "peak_hour_utc": 8,
    "level": "quiet"
   },
   {
-   "station": "YEBE",
+   "station": "BSHM",
+   "peak_roti": 0.028,
+   "peak_hour_utc": 11,
+   "level": "quiet"
+  },
+  {
+   "station": "TUC2",
    "peak_roti": 0.039,
-   "peak_hour_utc": 5,
+   "peak_hour_utc": 14,
+   "level": "quiet"
+  },
+  {
+   "station": "ASGA",
+   "peak_roti": 0.039,
+   "peak_hour_utc": 11,
+   "level": "quiet"
+  },
+  {
+   "station": "YEBE",
+   "peak_roti": 0.031,
+   "peak_hour_utc": 10,
    "level": "quiet"
   }
  ],
