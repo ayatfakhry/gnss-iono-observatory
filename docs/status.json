@@ -1,27 +1,27 @@
 {
- "date": "2026-12-28",
- "doy": 362,
- "generated_utc": "2026-12-29T17:29:21",
+ "date": "2026-12-29",
+ "doy": 363,
+ "generated_utc": "2026-12-30T19:31:49",
  "stations": [
   {
    "station": "NICO",
-   "error": "attempt to get argmax of an empty sequence"
+   "error": "Remote end closed connection without response"
   },
   {
    "station": "BSHM",
-   "error": "HTTP Error 404: Not Found"
+   "error": "Remote end closed connection without response"
   },
   {
    "station": "TUC2",
-   "error": "attempt to get argmax of an empty sequence"
+   "error": "Remote end closed connection without response"
   },
   {
    "station": "ASGA",
-   "error": "attempt to get argmax of an empty sequence"
+   "error": "Remote end closed connection without response"
   },
   {
    "station": "YEBE",
-   "error": "attempt to get argmax of an empty sequence"
+   "error": "Remote end closed connection without response"
   }
  ],
  "note": "GPS ROTI, elevation > 30 deg, 30 s data. Levels are indicative project thresholds, not a standard. No Kp comparison in this view."
